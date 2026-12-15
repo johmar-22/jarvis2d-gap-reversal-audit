@@ -1,0 +1,93 @@
+{
+ "id": "JVASP-27958_2d_pbe_ecut120",
+ "jid": "JVASP-27958",
+ "side": "2d",
+ "xc": "pbe",
+ "ecut": 120.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": false,
+ "status": "ok",
+ "reason": null,
+ "hash": "70d1a6937c4e1f53",
+ "kmesh": "12x12x1",
+ "natoms": 5,
+ "vacuum_widths": [
+  0.91,
+  0.91,
+  20.011
+ ],
+ "cell": [
+  [
+   3.154033,
+   -0.0,
+   0.0
+  ],
+  [
+   -1.577016,
+   2.731472,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   24.028991
+  ]
+ ],
+ "upf": {
+  "Mg": "Mg.pbe-spnl-kjpaw_psl.1.0.0.UPF",
+  "H": "H.pbe-kjpaw_psl.1.0.0.UPF",
+  "O": "O.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "engine": "e08",
+ "nosym_retry": "sym_rho_init_shell",
+ "scf_attempt": "1: beta 0.3 plain david",
+ "scf_outcomes": [
+  "scf0: stopped: sym_rho_init_shell (error 3): lone vector (0 min)",
+  "scf0_nosym: converged (7 min)"
+ ],
+ "nelec": 24.0,
+ "etot_ry": -227.4071376266628,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 7,
+ "nscf_outcomes": [
+  "david: ok"
+ ],
+ "nscf_recheck": {
+  "nbnd": 28,
+  "diagonaliser": "david",
+  "warnings": 4,
+  "edge_shift": 9.428569036629142e-13,
+  "ladder_shift": 1.0063061495202419e-12,
+  "gap_first": 3.2809641906933,
+  "gap_more_bands": 3.280964190694229
+ },
+ "nbnd": 28,
+ "gap": 3.280964190694229,
+ "vbm": -3.0379526734005853,
+ "cbm": 0.24301151729364354,
+ "direct": true,
+ "k_vbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  3.280964190694229,
+  3.6703086652899213,
+  4.345671372864235,
+  4.853320828693823,
+  5.345132663819229,
+  6.3301877997009175
+ ],
+ "nk_irr": 74,
+ "homo_xml": -3.0379526734005853,
+ "lumo_xml": 0.24301151729364354,
+ "seconds": 1037.4294383525848
+}

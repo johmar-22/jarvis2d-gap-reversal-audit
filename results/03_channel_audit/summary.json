@@ -1,0 +1,187 @@
+{
+  "tau_published": 0.5317499999999982,
+  "n_pairs": 353,
+  "n_usable": 228,
+  "funnel": {
+    "tail_gated": 21,
+    "control_gated": 29,
+    "parents_gated": 50,
+    "tail_after_structural": 20,
+    "tail_defective": 16,
+    "control_defective": 1
+  },
+  "fisher_p": 2.1793984758677334e-08,
+  "bins": [
+    {
+      "bin": "Delta < -0.532",
+      "n": 20,
+      "monolayer_defective": 16,
+      "rate": 0.8,
+      "ci95_low": 0.5633859970033314,
+      "ci95_high": 0.942666002949976,
+      "parent_defective": 0
+    },
+    {
+      "bin": "-0.532 to -0.1",
+      "n": 10,
+      "monolayer_defective": 6,
+      "rate": 0.6,
+      "ci95_low": 0.2623780766069451,
+      "ci95_high": 0.8784477418801728,
+      "parent_defective": 0
+    },
+    {
+      "bin": "-0.1 to 0.1",
+      "n": 33,
+      "monolayer_defective": 3,
+      "rate": 0.09090909090909091,
+      "ci95_low": 0.019154942987593317,
+      "ci95_high": 0.24331635075887126,
+      "parent_defective": 0
+    },
+    {
+      "bin": "0.1 to 0.532",
+      "n": 107,
+      "monolayer_defective": 8,
+      "rate": 0.07476635514018691,
+      "ci95_low": 0.032830662105633075,
+      "ci95_high": 0.1420116144213739,
+      "parent_defective": 0
+    },
+    {
+      "bin": "Delta > 0.532",
+      "n": 58,
+      "monolayer_defective": 2,
+      "rate": 0.034482758620689655,
+      "ci95_low": 0.004203647239811787,
+      "ci95_high": 0.11907731088039204,
+      "parent_defective": 0
+    }
+  ],
+  "sweep": [
+    {
+      "tau_eV": 0.072,
+      "stored_anomalous": 32,
+      "corrected_anomalous": 17,
+      "anomalous_on_either_channel": 17,
+      "dissolved": 15,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.085,
+      "stored_anomalous": 32,
+      "corrected_anomalous": 17,
+      "anomalous_on_either_channel": 17,
+      "dissolved": 15,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.1,
+      "stored_anomalous": 30,
+      "corrected_anomalous": 17,
+      "anomalous_on_either_channel": 17,
+      "dissolved": 13,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.2,
+      "stored_anomalous": 27,
+      "corrected_anomalous": 16,
+      "anomalous_on_either_channel": 16,
+      "dissolved": 11,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.3,
+      "stored_anomalous": 24,
+      "corrected_anomalous": 12,
+      "anomalous_on_either_channel": 12,
+      "dissolved": 12,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.4,
+      "stored_anomalous": 22,
+      "corrected_anomalous": 12,
+      "anomalous_on_either_channel": 12,
+      "dissolved": 10,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.48,
+      "stored_anomalous": 21,
+      "corrected_anomalous": 11,
+      "anomalous_on_either_channel": 11,
+      "dissolved": 10,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.5317,
+      "stored_anomalous": 20,
+      "corrected_anomalous": 11,
+      "anomalous_on_either_channel": 11,
+      "dissolved": 9,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.6,
+      "stored_anomalous": 18,
+      "corrected_anomalous": 9,
+      "anomalous_on_either_channel": 9,
+      "dissolved": 9,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.674,
+      "stored_anomalous": 17,
+      "corrected_anomalous": 9,
+      "anomalous_on_either_channel": 9,
+      "dissolved": 8,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.678,
+      "stored_anomalous": 17,
+      "corrected_anomalous": 9,
+      "anomalous_on_either_channel": 9,
+      "dissolved": 8,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.7,
+      "stored_anomalous": 17,
+      "corrected_anomalous": 8,
+      "anomalous_on_either_channel": 8,
+      "dissolved": 9,
+      "created": 0
+    },
+    {
+      "tau_eV": 0.8,
+      "stored_anomalous": 15,
+      "corrected_anomalous": 8,
+      "anomalous_on_either_channel": 8,
+      "dissolved": 7,
+      "created": 0
+    }
+  ],
+  "full_population_fisher_p": 9.275420221851984e-12,
+  "gapped_repeat_groups": {
+    "n": 17,
+    "median": 0.000500000000000167,
+    "p95": 0.5939799999999983,
+    "max": 2.5347,
+    "gross": [
+      "mp-561591"
+    ],
+    "max_without_gross": 0.10880000000000001
+  },
+  "rule_E_corrected": {
+    "n": 40,
+    "p95": 0.08523999999999958,
+    "max": 2.5347,
+    "boot95": [
+      0.001100000000000101,
+      2.5347
+    ]
+  }
+}

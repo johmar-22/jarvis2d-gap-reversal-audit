@@ -1,0 +1,98 @@
+{
+ "id": "JVASP-27758_2d_opt_ecut100",
+ "jid": "JVASP-27758",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 100.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": true,
+ "status": "ok",
+ "reason": null,
+ "hash": "de922985130fe841",
+ "kmesh": "12x12x1",
+ "natoms": 6,
+ "vacuum_widths": [
+  1.033,
+  1.033,
+  21.283
+ ],
+ "cell": [
+  [
+   3.577689,
+   -0.0,
+   0.0
+  ],
+  [
+   -1.788844,
+   3.09837,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   27.516583
+  ]
+ ],
+ "upf": {
+  "Hf": "Hf.pbe-spn-kjpaw_psl.1.0.0.UPF",
+  "N": "N.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "Cl": "Cl.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "engine": "e08",
+ "scf_attempt": "1: beta 0.3 plain david",
+ "scf_outcomes": [
+  "scf0: converged (10 min)"
+ ],
+ "nelec": 48.0,
+ "etot_ry": -1616.995626962763,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 0,
+ "nscf_outcomes": [
+  "david: ok"
+ ],
+ "nbnd": 32,
+ "gap": 2.4437481394390788,
+ "vbm": -1.902182743169209,
+ "cbm": 0.5415653962698698,
+ "direct": false,
+ "k_vbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.3333333336399461,
+  0.5773502371152035,
+  0.0
+ ],
+ "ladder": [
+  2.4437481394390788,
+  3.542035923028554,
+  4.013304031786641,
+  4.615385449617991,
+  4.6153902626614105,
+  4.880058000640632
+ ],
+ "nk_irr": 74,
+ "homo_xml": -1.902182743169209,
+ "lumo_xml": 0.5415653962698698,
+ "slab_zmin": 10.641701933178059,
+ "slab_zmax": 16.874881066821956,
+ "slab_thickness": 6.2331791336438975,
+ "cell_perp": 27.516622288479784,
+ "vacuum_width": 21.283443154835886,
+ "evac": 5.04812971608132,
+ "evac_flatness": 1.8608094946692688e-05,
+ "vacuum_asymmetry": 1.818233380390666e-05,
+ "electron_affinity": 4.50656431981145,
+ "ionisation_potential": 6.950312459250529,
+ "cbm_outside_1A": 0.012758339482749625,
+ "cbm_outside_2A": 0.0008346852860334764,
+ "cbm_outside_3A": 4.712822787800164e-05,
+ "vbm_outside_1A": 0.03231514115898604,
+ "vbm_outside_2A": 0.0033895115529654074,
+ "vbm_outside_3A": 0.0003080927913201581,
+ "seconds": 1136.6627089977264
+}

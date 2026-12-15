@@ -1,0 +1,27 @@
+compound,encut_2d,encut_3d,differs,larger,ratio_3d_2d,outcome_class
+AlClO,750.0,750.0,False,same,1.0,not reproduced by an independent code
+AlH3O3,750.0,1200.0,True,parent,1.6,not reproduced by an independent code
+AlHO2,1150.0,1150.0,False,same,1.0,survives the audit
+As2S3,600.0,750.0,True,parent,1.25,not reproduced by an independent code
+BN,1150.0,1100.0,True,monolayer,0.9565217391304348,not reproduced by an independent code
+CdBr2,500.0,500.0,False,same,1.0,not reproduced by an independent code
+CdI2,500.0,550.0,True,parent,1.1,not reproduced by an independent code
+CoH2O2,1100.0,850.0,True,monolayer,0.7727272727272727,not testable
+FeCl2,600.0,600.0,False,same,1.0,not testable
+Ge2Te,500.0,500.0,False,same,1.0,struck by the structural audit
+HfNCl,850.0,850.0,False,same,1.0,not reproduced by an independent code
+K2PdO2,700.0,750.0,True,parent,1.0714285714285714,struck by the structural audit
+Mg2H2O3,1000.0,1050.0,True,parent,1.05,survives the audit
+Mg3H2O4,1100.0,1200.0,True,parent,1.0909090909090908,survives the audit
+Mg4H2O5,1050.0,1100.0,True,parent,1.0476190476190477,survives the audit
+Mg5H2O6,1150.0,1150.0,False,same,1.0,survives the audit
+MgAl2S3,550.0,550.0,False,same,1.0,struck by the structural audit
+MgBr2,650.0,650.0,False,same,1.0,not reproduced by an independent code
+MgCl2,800.0,750.0,True,monolayer,0.9375,not reproduced by an independent code
+MgH2O2,800.0,900.0,True,parent,1.125,survives the audit
+MgRe2O8,750.0,1150.0,True,parent,1.5333333333333334,not reproduced by an independent code
+MnH2O2,750.0,800.0,True,parent,1.0666666666666667,not testable
+PbI2,500.0,500.0,False,same,1.0,not reproduced by an independent code
+YCl3,850.0,850.0,False,same,1.0,not reproduced by an independent code
+ZnCl2,650.0,650.0,False,same,1.0,not reproduced by an independent code
+ZrP2H2O6,1250.0,1250.0,False,same,1.0,not reproduced by an independent code

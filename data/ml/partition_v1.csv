@@ -1,0 +1,9 @@
+regime,model,level,confidently_anomalous,confidently_conventional,undetermined,n
+blocked,lgbm,80,0,3,350,353
+blocked,lgbm,90,0,0,353,353
+blocked,linear,80,7,0,346,353
+blocked,linear,90,2,0,351,353
+random,lgbm,80,7,64,282,353
+random,lgbm,90,3,2,348,353
+random,linear,80,9,0,344,353
+random,linear,90,1,0,352,353

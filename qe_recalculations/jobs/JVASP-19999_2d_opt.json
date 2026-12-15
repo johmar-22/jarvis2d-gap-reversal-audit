@@ -1,0 +1,98 @@
+{
+ "id": "JVASP-19999_2d_opt",
+ "jid": "JVASP-19999",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 60.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": true,
+ "status": "ok",
+ "reason": null,
+ "hash": "dc191987c3cc6024",
+ "kmesh": "12x12x1",
+ "natoms": 3,
+ "vacuum_widths": [
+  1.318,
+  1.318,
+  22.817
+ ],
+ "cell": [
+  [
+   4.56713,
+   -1.7e-05,
+   0.0
+  ],
+  [
+   -2.28358,
+   3.955242,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   26.6318
+  ]
+ ],
+ "upf": {
+  "Pb": "Pb.pbe-dn-kjpaw_psl.1.0.0.UPF",
+  "I": "I.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "scf_attempt": "1: beta 0.3 plain david",
+ "nelec": 28.0,
+ "etot_ry": -1637.5935928807867,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 2,
+ "nscf_recheck": {
+  "nbnd": 30,
+  "warnings": 5,
+  "edge_shift": 4.6851411639181606e-14,
+  "ladder_shift": 1.2718714970105793e-12,
+  "gap_first": 2.603236247045917,
+  "gap_more_bands": 2.6032362470458423
+ },
+ "nbnd": 30,
+ "gap": 2.6032362470458423,
+ "vbm": -3.9964993270928737,
+ "cbm": -1.3932630800470311,
+ "direct": false,
+ "k_vbm": [
+  0.1666663110357821,
+  -0.09622484886258005,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  2.6032362470458423,
+  3.386613473303457,
+  3.4873369544163912,
+  5.677053020738183,
+  5.914910049051067,
+  6.540000673311127
+ ],
+ "nk_irr": 43,
+ "homo_xml": -3.9964993270928737,
+ "lumo_xml": -1.3932630800470311,
+ "slab_zmin": 11.40834457240753,
+ "slab_zmax": 15.223455427592475,
+ "slab_thickness": 3.815110855184944,
+ "cell_perp": 26.631859158938415,
+ "vacuum_width": 22.81674830375347,
+ "evac": 2.6223089560284354,
+ "evac_flatness": 0.0002559371717092418,
+ "vacuum_asymmetry": 0.0010008033883814882,
+ "electron_affinity": 4.015572036075467,
+ "ionisation_potential": 6.618808283121309,
+ "cbm_outside_1A": 0.04252605439958457,
+ "cbm_outside_2A": 0.010469436305418078,
+ "cbm_outside_3A": 0.001805879111384301,
+ "vbm_outside_1A": 0.10213042302423969,
+ "vbm_outside_2A": 0.00886114549845185,
+ "vbm_outside_3A": 0.0005802700373892522,
+ "seconds": 756.8947896957397
+}

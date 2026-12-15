@@ -1,0 +1,9 @@
+regime,model,level,anomalous_below_minus_tau,conventional_above_tau,undetermined,below_zero_S3,above_zero,n
+blocked,lgbm,80,0,0,353,0,3,353
+blocked,lgbm,90,0,0,353,0,0,353
+blocked,linear,80,0,0,353,7,0,353
+blocked,linear,90,0,0,353,2,0,353
+random,lgbm,80,0,2,351,7,64,353
+random,lgbm,90,0,0,353,3,2,353
+random,linear,80,1,0,352,9,0,353
+random,linear,90,0,0,353,1,0,353

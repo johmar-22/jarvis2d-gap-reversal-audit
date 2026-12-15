@@ -1,0 +1,98 @@
+{
+ "id": "JVASP-19998_2d_opt",
+ "jid": "JVASP-19998",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 60.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": true,
+ "status": "ok",
+ "reason": null,
+ "hash": "28fdd3ed3dd288be",
+ "kmesh": "12x12x1",
+ "natoms": 3,
+ "vacuum_widths": [
+  1.113,
+  1.113,
+  26.024
+ ],
+ "cell": [
+  [
+   3.85692,
+   2e-05,
+   0.0
+  ],
+  [
+   -1.928443,
+   3.3402,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   28.9468
+  ]
+ ],
+ "upf": {
+  "Cd": "Cd.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "Cl": "Cl.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "scf_attempt": "1: beta 0.3 plain david",
+ "nelec": 26.0,
+ "etot_ry": -544.3806990778475,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 10,
+ "nscf_recheck": {
+  "nbnd": 29,
+  "warnings": 9,
+  "edge_shift": 6.128431095930864e-14,
+  "ladder_shift": 4.220623850414995e-12,
+  "gap_first": 3.827134239671503,
+  "gap_more_bands": 3.827134239671417
+ },
+ "nbnd": 29,
+ "gap": 3.827134239671417,
+ "vbm": -6.0354724732879435,
+ "cbm": -2.2083382336165265,
+ "direct": true,
+ "k_vbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  3.827134239671417,
+  6.246113808561079,
+  7.608627152521249,
+  7.636722363839711,
+  8.069027983137595,
+  8.387085424926347
+ ],
+ "nk_irr": 43,
+ "homo_xml": -6.0354724732879435,
+ "lumo_xml": -2.2083382336165265,
+ "slab_zmin": 13.011791216344676,
+ "slab_zmax": 15.93500878365531,
+ "slab_thickness": 2.9232175673106333,
+ "cell_perp": 28.946823186260794,
+ "vacuum_width": 26.02360561895016,
+ "evac": 2.1945470849782462,
+ "evac_flatness": 0.0014053617176599253,
+ "vacuum_asymmetry": 0.006789433963844349,
+ "electron_affinity": 4.402885318594773,
+ "ionisation_potential": 8.23001955826619,
+ "cbm_outside_1A": 0.1213056818700825,
+ "cbm_outside_2A": 0.027396355563509056,
+ "cbm_outside_3A": 0.003853995370144303,
+ "vbm_outside_1A": 0.015370643194347888,
+ "vbm_outside_2A": 0.00020756365291496603,
+ "vbm_outside_3A": 1.621430551934644e-06,
+ "seconds": 707.7275054454803
+}

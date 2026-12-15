@@ -1,0 +1,6 @@
+outcome,n,compounds,with archive channel test,with QE,with C2DB,"hybrid-level, same workflow (C&T 2021)"
+survives the audit,6,"AlHO2, Mg5H2O6, Mg2H2O3, Mg4H2O5, Mg3H2O4, MgH2O2",6,6,1,5
+undetermined,1,PbBrCl,0,1,0,0
+not reproduced by an independent code,18,"YCl3, MgRe2O8, GaHO2, Bi2SeO5, ZnCl2, MgCl2, ZrP2H2O6, MgBr2, AlClO, BN, HfNCl, YIO, As2S3, CdBr2, PbI2, Y3I7O, AlH3O3, CdI2",14,18,9,0
+not testable,3,"CoH2O2, MnH2O2, FeCl2",0,0,2,0
+struck by the structural audit,5,"MgAl2S3, K2PdO2, CdS, VCl2O, Ge2Te",0,0,1,0

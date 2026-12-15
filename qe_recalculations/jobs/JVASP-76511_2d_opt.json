@@ -1,0 +1,98 @@
+{
+ "id": "JVASP-76511_2d_opt",
+ "jid": "JVASP-76511",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 60.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": true,
+ "status": "ok",
+ "reason": null,
+ "hash": "73692c2b6eab3df1",
+ "kmesh": "12x12x1",
+ "natoms": 3,
+ "vacuum_widths": [
+  1.158,
+  1.158,
+  19.961
+ ],
+ "cell": [
+  [
+   2.006277,
+   -3.474974,
+   0.0
+  ],
+  [
+   2.006277,
+   3.474974,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   23.132788
+  ]
+ ],
+ "upf": {
+  "Cd": "Cd.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "Br": "Br.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "scf_attempt": "1: beta 0.3 plain david",
+ "nelec": 26.0,
+ "etot_ry": -796.4757176076585,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 1,
+ "nscf_recheck": {
+  "nbnd": 29,
+  "warnings": 1,
+  "edge_shift": 1.3322676295501878e-14,
+  "ladder_shift": 1.6751044995544362e-12,
+  "gap_first": 3.162970051255982,
+  "gap_more_bands": 3.1629700512559946
+ },
+ "nbnd": 29,
+ "gap": 3.1629700512559946,
+ "vbm": -4.586434932292604,
+ "cbm": -1.423464881036609,
+ "direct": true,
+ "k_vbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  3.1629700512559946,
+  5.3812352744854,
+  6.820976774687025,
+  6.924673426082098,
+  7.549679735993732,
+  8.023423587222998
+ ],
+ "nk_irr": 19,
+ "homo_xml": -4.586434932292604,
+ "lumo_xml": -1.423464881036609,
+ "slab_zmin": 9.980516019248638,
+ "slab_zmax": 13.152271980751367,
+ "slab_thickness": 3.171755961502729,
+ "cell_perp": 23.132748936651854,
+ "vacuum_width": 19.960992975149125,
+ "evac": 2.8653600690473358,
+ "evac_flatness": 2.080980499474805e-05,
+ "vacuum_asymmetry": 1.7763568394002505e-15,
+ "electron_affinity": 4.288824950083945,
+ "ionisation_potential": 7.451795001339939,
+ "cbm_outside_1A": 0.1660477875430384,
+ "cbm_outside_2A": 0.03922260286684831,
+ "cbm_outside_3A": 0.006259027037910481,
+ "vbm_outside_1A": 0.024478747191696404,
+ "vbm_outside_2A": 0.00037559589139180005,
+ "vbm_outside_3A": 4.620689574963421e-06,
+ "seconds": 340.15412163734436
+}

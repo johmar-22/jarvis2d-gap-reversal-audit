@@ -1,0 +1,84 @@
+{
+ "id": "JVASP-28262_2d_opt_ecut80",
+ "jid": "JVASP-28262",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 80.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": false,
+ "status": "ok",
+ "reason": null,
+ "hash": "7934f09e25c1b848",
+ "kmesh": "10x8x1",
+ "natoms": 8,
+ "vacuum_widths": [
+  1.52,
+  1.084,
+  19.678
+ ],
+ "cell": [
+  [
+   3.040352,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   3.82328,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   25.152066
+  ]
+ ],
+ "upf": {
+  "Ga": "Ga.pbe-dn-kjpaw_psl.1.0.0.UPF",
+  "H": "H.pbe-kjpaw_psl.1.0.0.UPF",
+  "O": "O.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "engine": "e08",
+ "scf_attempt": "1: beta 0.3 plain david",
+ "scf_outcomes": [
+  "scf0: converged (7 min)"
+ ],
+ "nelec": 52.0,
+ "etot_ry": -728.4824600441538,
+ "nscf_diagonaliser": "paro",
+ "nscf_unconverged_warnings": 0,
+ "nscf_outcomes": [
+  "david: c_bands (error 1): too many bands are not converged",
+  "cg: c_bands (error 1): too many bands are not converged",
+  "paro: ok"
+ ],
+ "nbnd": 34,
+ "gap": 3.0655615377373486,
+ "vbm": -3.177609223007183,
+ "cbm": -0.11204768526983404,
+ "direct": true,
+ "k_vbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  3.0655615377373486,
+  4.4081306264950655,
+  5.397954376257781,
+  5.841338906018537,
+  5.911879994121175,
+  6.16607705165578
+ ],
+ "nk_irr": 30,
+ "homo_xml": -3.177609223007183,
+ "lumo_xml": -0.11204768526983404,
+ "seconds": 766.1094872951508
+}

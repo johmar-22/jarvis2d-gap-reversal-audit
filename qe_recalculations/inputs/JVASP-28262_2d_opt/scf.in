@@ -1,0 +1,44 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'j01'
+  outdir = './tmp'
+  pseudo_dir = './pseudo'
+  verbosity = 'high'
+  disk_io = 'low'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 8
+  ntyp = 3
+  ecutwfc = 60.0000
+  ecutrho = 480.0000
+  input_dft = 'vdw-df-obk8'
+  nspin = 1
+  occupations = 'fixed'
+/
+&ELECTRONS
+  conv_thr = 1.0e-08
+  mixing_beta = 0.3
+  mixing_mode = 'plain'
+  electron_maxstep = 300
+  diagonalization = 'david'
+/
+ATOMIC_SPECIES
+  Ga 69.7230 Ga.pbe-dn-kjpaw_psl.1.0.0.UPF
+  H 1.0079 H.pbe-kjpaw_psl.1.0.0.UPF
+  O 15.9994 O.pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+      3.0403519734     0.0000000000     0.0000000000
+      0.0000000000     3.8232802713     0.0000000000
+      0.0000000000     0.0000000000    25.1520660000
+ATOMIC_POSITIONS crystal
+  Ga   0.4999996755   0.2634295143   0.4634353461
+  Ga   0.0000000000   0.7634294788   0.5365646539
+  H   0.0000000000   0.4800149564   0.3911838778
+  H   0.4999996755   0.9800149919   0.6088161222
+  O   0.0000000000   0.2636047790   0.4119085370
+  O   0.0000000000   0.2659326599   0.5199509003
+  O   0.4999996755   0.7659326245   0.4800490997
+  O   0.4999996755   0.7636047435   0.5880914630
+K_POINTS automatic
+  10 8 1 0 0 0

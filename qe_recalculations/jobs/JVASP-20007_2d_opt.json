@@ -1,0 +1,98 @@
+{
+ "id": "JVASP-20007_2d_opt",
+ "jid": "JVASP-20007",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 60.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": true,
+ "status": "ok",
+ "reason": null,
+ "hash": "0a7a0a91a0db18b4",
+ "kmesh": "12x12x1",
+ "natoms": 3,
+ "vacuum_widths": [
+  1.051,
+  1.051,
+  26.974
+ ],
+ "cell": [
+  [
+   3.641321,
+   -1.5e-05,
+   0.0
+  ],
+  [
+   -1.820674,
+   3.153469,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   29.722
+  ]
+ ],
+ "upf": {
+  "Mg": "Mg.pbe-spnl-kjpaw_psl.1.0.0.UPF",
+  "Cl": "Cl.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "scf_attempt": "1: beta 0.3 plain david",
+ "nelec": 24.0,
+ "etot_ry": -302.195353613268,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 1,
+ "nscf_recheck": {
+  "nbnd": 28,
+  "warnings": 0,
+  "edge_shift": 7.860379014346108e-14,
+  "ladder_shift": 2.3391066861222498e-11,
+  "gap_first": 6.039524095718804,
+  "gap_more_bands": 6.039524095718712
+ },
+ "nbnd": 28,
+ "gap": 6.039524095718712,
+ "vbm": -6.499956669329512,
+ "cbm": -0.4604325736107999,
+ "direct": true,
+ "k_vbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  6.039524095718712,
+  7.1223268815341045,
+  7.337005440536839,
+  7.481351852622802,
+  7.714355048393809,
+  7.982051336972117
+ ],
+ "nk_irr": 43,
+ "homo_xml": -6.499956669329512,
+ "lumo_xml": -0.4604325736107999,
+ "slab_zmin": 13.487244689414267,
+ "slab_zmax": 16.234755310585722,
+ "slab_thickness": 2.7475106211714557,
+ "cell_perp": 29.72197889846225,
+ "vacuum_width": 26.974468277290796,
+ "evac": 1.9850610732646272,
+ "evac_flatness": 0.001691027032418635,
+ "vacuum_asymmetry": 0.008716902185147868,
+ "electron_affinity": 2.445493646875427,
+ "ionisation_potential": 8.485017742594138,
+ "cbm_outside_1A": 0.2959306874668626,
+ "cbm_outside_2A": 0.13314353212555297,
+ "cbm_outside_3A": 0.05244746376768339,
+ "vbm_outside_1A": 0.015146527230324947,
+ "vbm_outside_2A": 0.00012807818612714517,
+ "vbm_outside_3A": 1.267018761796912e-06,
+ "seconds": 501.9976809024811
+}

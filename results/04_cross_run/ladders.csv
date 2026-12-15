@@ -1,0 +1,101 @@
+jid,formula,delta_gap,scf_split,zero_moment,scf_lower,scf_higher,channels,loptics,loptics_vs_scf_lower,loptics_vs_scf_higher
+JVASP-13535,CoTeO4,0.297,0.07939999999999969,False,,,,,,
+JVASP-13536,SbTe,-0.05,,True,,,,,,
+JVASP-13544,As2Se3,0.2850000000000001,0.1625000000000001,True,"[1.421, 1.582, 1.655]","[1.583, 1.674, 1.95]",first has 1 extra state below,,,
+JVASP-13546,VBr2,0.102,2.8613999999999997,False,,,,,,
+JVASP-13602,PtI2,0.191,0.055299999999999905,True,"[1.316, 1.468, 1.669]","[1.371, 1.468, 1.61]",same,"[1.175, 1.468, 1.562]",differ,first has 1 extra state below
+JVASP-13647,Ge2Te,-0.746,,True,,,,,,
+JVASP-14432,AlHO2,-3.669,1.2436000000000003,True,"[1.499, 2.444, 2.627]","[2.743, 2.908, 3.674]",differ,"[2.732, 2.888, 3.685]",differ,same
+JVASP-14443,YBrO,-0.2679999999999998,0.4154,True,"[3.379, 3.651, 4.425]","[3.794, 4.424, 4.997]",differ,,,
+JVASP-14445,BiOF,0.4539999999999997,0.13139999999999974,True,"[3.437, 3.782, 4.201]","[3.568, 4.129, 4.735]",differ,"[3.21, 3.462, 3.783]",first has 1 extra state below,differ
+JVASP-19999,PbI2,-0.6739999999999997,1.0541,True,"[1.598, 2.652, 3.503]","[2.652, 3.503, 3.503]",first has 1 extra state below,,,
+JVASP-20007,MgCl2,-1.396,1.9610000000000003,True,"[4.245, 6.211, 6.876]","[6.206, 6.85, 7.279]",first has 1 extra state below,"[3.62, 6.216, 6.373]",differ,first has 1 extra state below
+JVASP-20014,YCl3,-3.022,3.4263000000000003,True,"[1.543, 1.734, 2.437]","[4.969, 4.97, 5.055]",differ,"[4.969, 4.97, 5.055]",differ,same
+JVASP-20017,MnI2,0.0030000000000001,1.0214999999999996,False,,,,"[0.509, 0.592, 2.201]",differ,differ
+JVASP-27754,NiH2O2,-0.087,0.3718,False,,,,,,
+JVASP-27758,HfNCl,-1.0300000000000002,0.3460000000000001,True,"[1.182, 1.871, 3.52]","[1.528, 1.946, 3.52]",differ,"[2.404, 3.52, 4.112]",differ,differ
+JVASP-27766,CrAgP2S6,0.1649999999999999,0.46199999999999974,False,,,,,,
+JVASP-27773,ZnCl2,-1.652,2.2113000000000005,True,"[2.106, 2.676, 4.32]","[4.317, 5.175, 5.27]",first has 2 extra states below,"[4.319, 6.188, 6.913]",second has 2 extra states below,same
+JVASP-27847,SiS,-0.017,0.0,True,,,,"[0.641, 1.392, 1.681]",same,same
+JVASP-27899,ZrP2H2O6,-1.3369999999999995,0.009700000000000042,True,,,,"[4.397, 4.734, 4.734]",second has 2 extra states below,second has 2 extra states below
+JVASP-27906,CrClO,0.0879999999999999,2.7762000000000007,False,,,,,,
+JVASP-27913,MnH2O2,-0.618,3.3348,False,,,,,,
+JVASP-27920,NiI2,0.167,1.4367,False,,,,,,
+JVASP-27954,Mg5H2O6,-2.721,0.8318999999999996,True,"[1.543, 2.217, 2.387]","[2.375, 2.398, 2.814]",first has 2 extra states below,"[2.42, 2.432, 3.658]",second has 2 extra states below,same
+JVASP-27955,Mg4H2O5,-2.524,0.35550000000000015,True,"[2.023, 2.054, 2.678]","[2.379, 2.406, 3.165]",differ,"[1.624, 1.789, 2.455]",differ,first has 2 extra states below
+JVASP-27956,Mg3H2O4,-1.965,0.16259999999999986,True,"[2.285, 2.396, 3.01]","[2.447, 2.517, 3.247]",first has 1 extra state below,"[2.31, 2.364, 2.989]",same,first has 1 extra state below
+JVASP-27957,Mg2H2O3,-2.548,0.2815000000000001,True,"[1.52, 1.777, 2.547]","[1.802, 2.114, 2.544]",first has 1 extra state below,,,
+JVASP-27958,MgH2O2,-1.418,0.007200000000000095,True,,,,"[3.152, 3.431, 3.811]",same,same
+JVASP-27971,CoCl2O8,0.012,4.3109,False,,,,"[0.599, 0.629, 4.108]",differ,first has 4 extra states below
+JVASP-27982,ZnC2S2O6F6,-0.0090000000000003,0.0,True,,,,"[5.951, 6.258, 6.652]",same,same
+JVASP-27996,K2PdO2,-1.464,,True,,,,,,
+JVASP-28065,AgBiP2Se6,-0.0929999999999999,0.3639000000000001,True,"[1.087, 1.451, 2.176]","[1.451, 2.176, 2.257]",first has 1 extra state below,"[1.451, 2.177, 2.301]",second has 1 extra state below,same
+JVASP-28106,CoH2O2,-0.685,,False,,,,,,
+JVASP-28218,MnC2O6,1.517,0.26420000000000066,False,,,,,,
+JVASP-28262,GaHO2,-1.769,2.0307999999999997,True,"[1.216, 1.228, 3.25]","[3.246, 4.427, 4.758]",first has 2 extra states below,"[3.25, 4.466, 5.421]",second has 2 extra states below,same
+JVASP-31368,MoO3,-0.0969999999999999,,,,,,,,
+JVASP-31375,PdSeO3,-0.0429999999999999,9.999999999976694e-05,True,,,,"[1.111, 1.235, 2.713]",same,same
+JVASP-5887,CdBr2,-0.1779999999999999,0.6845999999999997,True,"[2.564, 3.248, 5.516]","[3.248, 5.519, 5.944]",first has 1 extra state below,"[3.248, 3.861, 5.08]",second has 1 extra state below,same
+JVASP-5888,SnO,2.52,0.10650000000000004,True,"[3.025, 3.186, 3.193]","[3.131, 3.187, 4.411]",first has 1 extra state below,"[3.131, 3.186, 4.411]",second has 1 extra state below,same
+JVASP-60249,TeO2,-0.484,0.9975,True,"[1.701, 2.699, 3.249]","[2.699, 3.249, 3.329]",first has 1 extra state below,"[2.091, 2.423, 2.691]",differ,first has 2 extra states below
+JVASP-60290,NiBr2,0.1589999999999999,2.9938000000000002,False,,,,,,
+JVASP-60296,Nb3I8,-0.116,,True,,,,,,
+JVASP-6031,MnI2,-0.0029999999999998,1.0222000000000002,False,,,,"[0.509, 0.593, 2.378]",differ,first has 3 extra states below
+JVASP-60337,Ag3SnP7,-0.13,0.0,True,,,,"[0.348, 0.825, 1.305]",same,same
+JVASP-60353,CoCl2O8,0.015,4.3079,False,,,,"[0.607, 0.637, 4.117]",differ,first has 3 extra states below
+JVASP-60363,SbPO4,0.1029999999999997,0.20610000000000017,True,"[4.168, 4.471, 4.726]","[4.375, 4.457, 4.716]",first has 1 extra state below,"[4.465, 4.476, 5.447]",second has 1 extra state below,same
+JVASP-60389,CrGeTe3,0.102,0.1799000000000004,False,,,,,,
+JVASP-60392,CrPS4,0.123,0.2665000000000002,False,,,,,,
+JVASP-6040,MgBr2,-1.3139999999999996,1.8758000000000004,True,"[3.164, 3.413, 5.046]","[5.04, 6.03, 6.279]",first has 2 extra states below,,,
+JVASP-60454,MoCl3,0.1529999999999999,0.05010000000000003,False,,,,"[0.071, 0.78, 1.489]",first has 1 extra state below,first has 1 extra state below
+JVASP-60480,FeCl2,-0.613,,False,,,,"[0.463, 0.538, 3.81]",differ,differ
+JVASP-60482,TiCl3,-0.178,,False,,,,,,
+JVASP-60504,ScHO2,-0.4539999999999997,0.0007999999999999119,True,,,,"[3.908, 4.037, 4.468]",same,same
+JVASP-60505,AlH3O3,-0.5920000000000005,0.005399999999999849,True,,,,,,
+JVASP-60512,As2S3,-0.3399999999999998,0.10990000000000011,True,"[1.718, 1.828, 1.961]","[1.828, 1.961, 1.969]",first has 1 extra state below,"[1.255, 1.664, 1.902]",first has 1 extra state below,first has 2 extra states below
+JVASP-60555,MgRe2O8,-2.803,0.011799999999999145,True,,,,"[4.079, 4.079, 4.273]",second has 3 extra states below,second has 3 extra states below
+JVASP-60582,CoTeO4,0.296,0.07269999999999932,False,,,,,,
+JVASP-60589,NiTeO4,0.3229999999999999,0.48599999999999977,False,,,,,,
+JVASP-6064,MnCl2,0.1060000000000001,0.3559000000000001,False,,,,"[0.585, 0.669, 3.399]",differ,differ
+JVASP-6067,MnBr2,0.0449999999999999,0.6438000000000001,False,,,,,,
+JVASP-6088,CrBr3,0.171,1.1543000000000005,False,,,,,,
+JVASP-6211,ReAg2Cl6,0.146,1.4977,False,,,,,,
+JVASP-6253,HgPS3,0.1379999999999999,0.05569999999999986,True,"[1.817, 1.873, 2.224]","[1.873, 2.476, 2.821]",same,,,
+JVASP-6271,AlClO,-1.2300000000000004,1.3413000000000004,True,"[4.712, 5.571, 5.609]","[6.053, 6.47, 6.541]",first has 3 extra states below,"[5.825, 5.87, 6.129]",differ,first has 2 extra states below
+JVASP-6292,PPdSe,-0.2410000000000001,0.0,True,,,,"[1.079, 1.171, 1.484]",same,same
+JVASP-6385,InAgP2S6,0.0499999999999999,0.3498999999999999,True,"[1.029, 1.379, 1.574]","[1.379, 2.64, 2.997]",first has 1 extra state below,,,
+JVASP-6397,CrI2,0.144,2.5896000000000003,False,,,,,,
+JVASP-6640,MgAl2S3,-2.179,0.0,True,,,,,,
+JVASP-6724,SbSI,-0.2689999999999999,0.0,True,,,,,,
+JVASP-6769,CdI2,-0.5880000000000003,0.8473999999999999,True,"[1.531, 2.352, 2.755]","[2.379, 2.755, 3.592]",first has 1 extra state below,"[1.425, 2.379, 2.754]",differ,first has 1 extra state below
+JVASP-6829,CrBrO,0.074,2.1706000000000003,False,,,,,,
+JVASP-6901,Bi2TeI,-0.011,,True,,,,,,
+JVASP-6943,CrCl3,0.1989999999999998,1.5023999999999997,False,,,,,,
+JVASP-7048,CdPS3,0.155,0.06700000000000017,True,"[1.963, 2.021, 2.038]","[2.03, 2.342, 2.468]",same,,,
+JVASP-741,PtS2,0.905,0.29010000000000025,True,"[1.626, 2.196, 2.613]","[1.917, 2.417, 3.969]",differ,"[1.259, 1.917, 2.478]",differ,first has 1 extra state below
+JVASP-75061,CdS,-0.833,,,,,,,,
+JVASP-75138,Bi2SeO5,-1.742,,,,,,,,
+JVASP-75155,Te2SO7,-0.0999999999999996,,,,,,,,
+JVASP-75159,VCl2O,-0.827,,,,,,,,
+JVASP-75175,AgBiSCl2,-0.4509999999999999,,,,,,,,
+JVASP-75178,CdSbS2Cl,-0.3759999999999999,,,,,,,,
+JVASP-75269,CrPO4,-0.1280000000000001,,,,,,,,
+JVASP-75287,Y3I7O,-0.6299999999999999,,,,,,,,
+JVASP-75290,YIO,-0.0510000000000001,,,,,,,,
+JVASP-75380,PbBrCl,-0.6639999999999997,,,,,,,,
+JVASP-76342,NiCl2,0.1579999999999999,3.6024999999999996,False,,,,,,
+JVASP-76350,Nb3Br8,-0.078,0.1625000000000003,False,,,,,,
+JVASP-76360,TcP3,-0.417,,True,,,,,,
+JVASP-76418,SbPO4,0.1419999999999994,0.2614000000000001,True,"[4.207, 4.478, 4.73]","[4.468, 4.478, 5.434]",first has 1 extra state below,"[4.468, 4.478, 5.421]",second has 1 extra state below,same
+JVASP-76440,PbI2,-0.1590000000000002,0.54,True,"[2.098, 2.638, 3.457]","[2.638, 3.158, 3.458]",first has 1 extra state below,"[2.638, 3.457, 3.489]",second has 1 extra state below,same
+JVASP-76498,CrCl3,1.704,1.5193000000000008,False,,,,"[0.033, 0.162, 0.168]",first has 5 extra states below,differ
+JVASP-76511,CdBr2,-0.7209999999999999,1.2865000000000002,True,"[1.961, 2.854, 3.249]","[3.247, 3.384, 4.599]",first has 2 extra states below,"[3.248, 5.518, 6.723]",second has 2 extra states below,same
+JVASP-76567,As2S3,-0.7799999999999998,0.20330000000000004,True,"[1.278, 1.828, 1.919]","[1.482, 1.828, 1.902]",differ,"[1.354, 1.723, 1.902]",same,differ
+JVASP-76581,PbI2,-0.0969999999999999,0.4950999999999999,True,"[2.157, 2.652, 3.503]","[2.652, 3.503, 3.503]",first has 1 extra state below,,,
+JVASP-76608,YIO,-0.939,1.0764,True,"[2.56, 3.356, 3.893]","[3.637, 3.667, 4.148]",differ,"[3.637, 3.667, 4.212]",differ,same
+JVASP-76621,MoSe2,0.2560000000000001,0.1975,True,"[1.249, 1.921, 2.199]","[1.446, 1.962, 2.399]",differ,"[1.446, 1.961, 2.399]",differ,same
+JVASP-76637,CoTeO4,0.299,0.07519999999999882,False,,,,,,
+JVASP-77700,BN,-1.069,0.7864,True,"[2.753, 4.104, 4.796]","[3.539, 4.187, 4.549]",differ,"[4.243, 4.566, 4.833]",differ,second has 1 extra state below
+JVASP-77997,HgIBr,-0.3409999999999999,0.5720000000000001,True,"[1.548, 2.249, 2.456]","[2.12, 3.001, 3.611]",differ,"[2.12, 2.916, 3.747]",differ,same
+JVASP-8879,VCl2,0.076,3.5401,False,,,,,,
+JVASP-8945,NiBr2,0.173,2.9828,False,,,,,,

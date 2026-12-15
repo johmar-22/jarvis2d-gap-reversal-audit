@@ -1,0 +1,17 @@
+subset,regime,model,nominal,empirical,mean_width_eV,median_width_eV,n
+all,blocked,lgbm,80,84.7,2.067,1.509,444
+all,blocked,linear,80,86.9,2.059,1.565,444
+all,random,lgbm,80,83.3,1.18,1.217,444
+all,random,linear,80,83.3,1.51,1.442,444
+all,blocked,lgbm,90,91.4,3.215,2.451,444
+all,blocked,linear,90,92.1,2.877,2.237,444
+all,random,lgbm,90,93.9,2.755,2.696,444
+all,random,linear,90,93.0,2.423,2.193,444
+clean,blocked,lgbm,80,84.1,1.563,1.532,353
+clean,blocked,linear,80,87.3,1.634,1.663,353
+clean,random,lgbm,80,78.2,0.987,1.034,353
+clean,random,linear,80,79.3,1.245,1.165,353
+clean,blocked,lgbm,90,94.1,2.674,2.719,353
+clean,blocked,linear,90,93.2,2.459,2.311,353
+clean,random,lgbm,90,90.9,2.029,2.262,353
+clean,random,linear,90,90.1,1.973,1.87,353

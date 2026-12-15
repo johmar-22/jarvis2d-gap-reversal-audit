@@ -1,0 +1,3 @@
+labels,auc,ci_lo,ci_hi,n_positive
+published,0.661,0.5563,0.7583,33
+relabelled,0.7017,0.5762,0.8251,17

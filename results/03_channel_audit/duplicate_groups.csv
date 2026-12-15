@@ -1,0 +1,89 @@
+reference_str,jid,formula,optb88vdw_bandgap,encut,split,verdict,gate_ok,gate_reason,gap_corr
+mp-694,JVASP-10,VSe2,0.0,500.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-48,JVASP-14740,C,0.0,1100.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-568394,JVASP-86106,MoCl3,0.418,900.0,0.12829999999999986,magnetic: channel test does not apply,False,non-zero moment,0.418
+mp-27440,JVASP-5347,ZrCl,0.0,900.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-27507,JVASP-5359,ScCl,0.0,650.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-11493,JVASP-4741,LuPb2,0.0,500.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-27440,JVASP-18439,ZrCl,0.0,600.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-568394,JVASP-86706,MoCl3,0.418,900.0,0.1287000000000007,magnetic: channel test does not apply,False,non-zero moment,0.418
+mp-569581,JVASP-60710,Bi2Pt,0.0,850.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-561591,JVASP-12125,ZnWO4,0.615,1250.0,0.0,"zero moment, channels agree",True,ok,0.6147
+mp-569581,JVASP-12137,Bi2Pt,0.0,850.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-771247,JVASP-12174,CoTeO4,0.0,1200.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-23759,JVASP-5284,SrH2,1.678,700.0,0.0,"zero moment, channels agree",True,ok,1.6784999999999999
+mp-771247,JVASP-60766,CoTeO4,0.0,1200.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-694,JVASP-18940,VSe2,0.0,500.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-27153,JVASP-60638,UBr4,0.176,700.0,2.8233,magnetic: channel test does not apply,False,non-zero moment,0.176
+mp-25214,JVASP-18420,NbO2,0.0,1150.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-22971,JVASP-5191,SbSBr,1.71,650.0,0.0,"zero moment, channels agree",True,ok,1.7096
+mp-13383,JVASP-4852,ScAgP2Se6,1.481,750.0,0.0,"zero moment, channels agree",True,ok,1.4806000000000004
+mp-27507,JVASP-18445,ScCl,0.0,650.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-80,JVASP-14821,Sb,0.0,500.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-13384,JVASP-4855,ErAgP2Se6,1.651,650.0,0.0,"zero moment, channels agree",True,ok,1.6510000000000002
+mp-5745,JVASP-4495,Nb2CS2,0.0,850.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-80,JVASP-12177,Sb,0.0,500.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-27683,JVASP-18456,LiSnS2,0.0,800.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-28910,JVASP-18505,CrS2,0.0,700.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-25433,JVASP-105583,TiO2,2.327,500.0,,no archive,False,no archive,2.327
+mp-29535,JVASP-18526,CeSiI,0.0,1350.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-3123,JVASP-19025,PPdSe,0.716,950.0,0.0,"zero moment, channels agree",True,ok,0.7161999999999997
+mp-1640,JVASP-12068,Ho2C,0.0,850.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-27785,JVASP-18463,TiBr2,0.0,500.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-7715,JVASP-14911,AgF2,0.0,900.0,,no archive,False,no archive,0.0
+mp-5745,JVASP-15633,Nb2CS2,0.0,850.0,,no archive,False,no archive,0.0
+mp-13383,JVASP-49148,ScAgP2Se6,1.481,750.0,0.0,"zero moment, channels agree",True,ok,1.4805000000000001
+mp-13384,JVASP-49149,ErAgP2Se6,1.651,650.0,0.0,"zero moment, channels agree",True,ok,1.6509
+mp-25433,JVASP-308,TiO2,2.354,850.0,0.0,"zero moment, channels agree",True,ok,2.3537
+mp-20526,JVASP-260,PbS,1.293,650.0,0.0,"zero moment, channels agree",True,ok,1.2928999999999995
+mp-561591,JVASP-60701,ZnWO4,3.149,1250.0,0.0,"zero moment, channels agree",True,ok,3.1494
+mp-22210,JVASP-13898,Co2As,0.0,650.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-28860,JVASP-58924,P2Se5,1.049,750.0,0.0,"zero moment, channels agree",True,ok,1.0489000000000002
+mp-29849,JVASP-29263,Ag3SnP7,0.447,650.0,0.0,"zero moment, channels agree",True,ok,0.4471999999999996
+mp-552120,JVASP-29380,YClO,4.286,800.0,0.0,"ISPIN=1: single channel, no split possible",True,ok,4.2855
+mp-3123,JVASP-4418,PPdSe,0.716,950.0,0.0,"zero moment, channels agree",True,ok,0.7164000000000001
+mp-29535,JVASP-12097,CeSiI,0.0,1350.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-22992,JVASP-12074,TiClO,0.0,850.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-13126,JVASP-13861,ZrN,0.0,850.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-25214,JVASP-12003,NbO2,0.0,900.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-27153,JVASP-12080,UBr4,0.177,700.0,2.8230999999999997,magnetic: channel test does not apply,False,non-zero moment,0.177
+mp-542180,JVASP-26127,ThTe2I2,0.867,500.0,0.0,"zero moment, channels agree",True,ok,0.8669999999999995
+mp-552120,JVASP-26401,YClO,4.284,800.0,0.0,"zero moment, channels agree",True,ok,4.2845
+mp-27399,JVASP-5344,SbBr3,2.851,700.0,0.0,"zero moment, channels agree",True,ok,2.8508
+mp-7715,JVASP-4549,AgF2,0.0,900.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-556939,JVASP-25690,NpIO,0.0,1200.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-1009757,JVASP-25110,Se,0.0,500.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-554340,JVASP-26529,CrF2,0.554,800.0,5.9854,magnetic: channel test does not apply,False,non-zero moment,0.554
+mp-11493,JVASP-16572,LuPb2,0.0,500.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-80,JVASP-25336,Sb,0.0,500.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-10228,JVASP-581,NbSe2,0.0,500.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-556939,JVASP-29428,NpIO,0.0,1200.0,0.0,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-557685,JVASP-29443,NbIO2,0.798,1250.0,0.0,"ISPIN=1: single channel, no split possible",True,ok,0.7978999999999998
+mp-554340,JVASP-29393,CrF2,0.0,800.0,0.0,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-20526,JVASP-13762,PbS,1.293,650.0,0.0,"zero moment, channels agree",True,ok,1.2927
+mp-27683,JVASP-13919,LiSnS2,0.0,800.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-542180,JVASP-29345,ThTe2I2,0.867,500.0,0.0,"zero moment, channels agree",True,ok,0.8668
+mp-27922,JVASP-179,GeI2,2.062,500.0,0.0,"zero moment, channels agree",True,ok,2.0620000000000003
+mp-48,JVASP-48,C,0.0,1100.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-22992,JVASP-18329,TiClO,0.0,850.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-29950,JVASP-5743,Nb3Cl8,0.0,900.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-1009757,JVASP-28354,Se,0.0,500.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-22210,JVASP-18174,Co2As,0.0,650.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-27785,JVASP-5386,TiBr2,0.0,500.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-28860,JVASP-5590,P2Se5,1.049,750.0,0.0,"zero moment, channels agree",True,ok,1.0489000000000002
+mp-13126,JVASP-17177,ZrN,0.0,850.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-1640,JVASP-19788,Ho2C,0.0,850.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-10228,JVASP-15937,NbSe2,0.0,500.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-557685,JVASP-25591,NbIO2,0.799,1250.0,0.0,"ISPIN=1: single channel, no split possible",True,ok,0.7989999999999999
+mp-28910,JVASP-192,CrS2,0.0,700.0,,magnetic: channel test does not apply,False,non-zero moment,0.0
+mp-29950,JVASP-59065,Nb3Cl8,0.0,900.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-48,JVASP-25183,C,0.0,1100.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-29509,JVASP-12008,Zn2AsO4,0.0,1350.0,,metallic or smeared: gap undefined,False,no gap can be formed from the archive,0.0
+mp-29849,JVASP-59049,Ag3SnP7,0.448,650.0,0.0,"zero moment, channels agree",True,ok,0.4475000000000007
+mp-27922,JVASP-165069,GeI2,2.146,500.0,,no archive,False,no archive,2.146
+mp-27399,JVASP-164016,SbBr3,2.742,500.0,,no archive,False,no archive,2.742
+mp-27440,JVASP-163374,ZrCl,0.0,500.0,,no archive,False,no archive,0.0
+mp-569581,JVASP-165486,Bi2Pt,0.0,500.0,,no archive,False,no archive,0.0
+mp-22971,JVASP-176725,SbSBr,1.661,500.0,,no archive,False,no archive,1.661
+mp-23759,JVASP-174173,SrH2,1.679,500.0,,no archive,False,no archive,1.679
+mp-29509,JVASP-176765,ZnAs2O4,3.471,500.0,,no archive,False,no archive,3.471

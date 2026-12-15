@@ -1,0 +1,241 @@
+job,status,recorded_hash,recomputed_hash,match,nosym_rerun,more_bands_diagonaliser
+JVASP-20007_2d_opt,ok,0a7a0a91a0db18b4,0a7a0a91a0db18b4,True,False,not recorded
+JVASP-27958_2d_opt,ok,115cf60fdc749c73,115cf60fdc749c73,True,False,not recorded
+JVASP-4119_3d_opt,ok,60c933151455d2d4,60c933151455d2d4,True,False,not recorded
+JVASP-19999_2d_opt,ok,dc191987c3cc6024,dc191987c3cc6024,True,False,not recorded
+JVASP-161_3d_opt,ok,6ffaa6652803934d,6ffaa6652803934d,True,False,
+JVASP-27957_2d_opt,ok,22316780ede30a2d,22316780ede30a2d,True,False,not recorded
+JVASP-8705_3d_opt,ok,129657e423ae9ac6,129657e423ae9ac6,True,False,
+JVASP-14432_2d_opt,ok,5e4bcd09b5d1c9db,5e4bcd09b5d1c9db,True,False,not recorded
+JVASP-12038_3d_opt,ok,601e4b82074e3dea,601e4b82074e3dea,True,False,not recorded
+JVASP-27955_2d_opt,ok,fe27437318a9e548,fe27437318a9e548,True,False,not recorded
+JVASP-13094_3d_opt,ok,f7795a98d5ed0772,f7795a98d5ed0772,True,False,not recorded
+JVASP-77700_2d_opt,ok,0edcea18a2d6ca9a,0edcea18a2d6ca9a,True,False,
+JVASP-29590_3d_opt,ok,ba76307213bf61ec,ba76307213bf61ec,True,False,
+JVASP-27956_2d_opt,ok,5ac77dee224e5fa0,5ac77dee224e5fa0,True,False,not recorded
+JVASP-13095_3d_opt,ok,c460ba9de04bd536,c460ba9de04bd536,True,False,not recorded
+JVASP-27954_2d_opt,ok,f14809b0b3f59548,f14809b0b3f59548,True,False,not recorded
+JVASP-13093_3d_opt,ok,cc7eff2e2a70e601,cc7eff2e2a70e601,True,False,not recorded
+JVASP-60505_2d_opt,ok,09f1f03aa4e2af93,09f1f03aa4e2af93,True,False,not recorded
+JVASP-29793_3d_opt,ok,ad7777eaa3b31ce3,ad7777eaa3b31ce3,True,False,not recorded
+JVASP-60555_2d_opt,ok,af85f9ed80d0eb30,af85f9ed80d0eb30,True,False,not recorded
+JVASP-12050_3d_opt,ok,80c20e2245d26915,80c20e2245d26915,True,False,not recorded
+JVASP-76567_2d_opt,ok,da5a8a85236d5e2e,da5a8a85236d5e2e,True,False,
+JVASP-14163_3d_opt,ok,c119b3142a070902,c119b3142a070902,True,False,not recorded
+JVASP-20014_2d_opt,ok,0f225c9d7ea9df1a,0f225c9d7ea9df1a,True,False,
+JVASP-3810_3d_opt,ok,6003fab17f759ebe,6003fab17f759ebe,True,False,
+JVASP-19999_2d_pbe,ok,aca0ea8d1f071ae4,aca0ea8d1f071ae4,True,False,not recorded
+JVASP-19999_2d_pbe_soc,ok,8086dd5eb681e7f2,8086dd5eb681e7f2,True,False,
+JVASP-6769_2d_pbe,ok,71ffe5d0804a7fea,71ffe5d0804a7fea,True,False,not recorded
+JVASP-6769_2d_pbe_soc,ok,c02287cac73f84b8,c02287cac73f84b8,True,True,not recorded
+JVASP-6769_2d_pbe_nosym,ok,dae473d941f908e1,dae473d941f908e1,True,False,not recorded
+JVASP-170_3d_opt,ok,a4db5b2d9228cc61,a4db5b2d9228cc61,True,False,
+JVASP-76511_2d_opt,ok,73692c2b6eab3df1,73692c2b6eab3df1,True,False,not recorded
+JVASP-22646_3d_opt,ok,94f8f1b98977a012,94f8f1b98977a012,True,False,not recorded
+JVASP-6040_2d_opt,ok,4e8fa6215c7d6f8a,4e8fa6215c7d6f8a,True,False,
+JVASP-2068_3d_opt,ok,0dccae6609d312d6,0dccae6609d312d6,True,False,
+JVASP-27773_2d_opt,ok,5df44d0920488cbe,5df44d0920488cbe,True,False,
+JVASP-12129_3d_opt,ok,1a8596cc27b0a1a7,1a8596cc27b0a1a7,True,False,
+JVASP-27758_2d_opt,ok,f6ba5f1045a65241,f6ba5f1045a65241,True,False,
+JVASP-12110_3d_opt,ok,d6d66c2b9e6e5ad9,d6d66c2b9e6e5ad9,True,False,
+JVASP-6769_2d_opt,ok,27c281798ce680f6,27c281798ce680f6,True,False,not recorded
+JVASP-5485_3d_opt,ok,c8a56365089ff72d,c8a56365089ff72d,True,False,not recorded
+JVASP-6271_2d_opt,ok,9b203c90a130c9db,9b203c90a130c9db,True,False,not recorded
+JVASP-13787_3d_opt,ok,c267ae1458b66218,c267ae1458b66218,True,False,not recorded
+JVASP-27899_2d_opt,ok,1d5538018f6d0fb8,1d5538018f6d0fb8,True,False,not recorded
+JVASP-12585_3d_opt,ok,30bb90b9ce9e83fa,30bb90b9ce9e83fa,True,False,not recorded
+JVASP-19998_2d_opt,ok,28fdd3ed3dd288be,28fdd3ed3dd288be,True,False,not recorded
+JVASP-1933_3d_opt,ok,6a2460fc45f626b1,6a2460fc45f626b1,True,False,
+JVASP-19989_2d_opt,ok,213877c6b5d0fc0b,213877c6b5d0fc0b,True,False,
+JVASP-7785_3d_opt,ok,e31829a911379a1b,e31829a911379a1b,True,False,
+JVASP-14417_2d_opt,ok,f44d0fd90c98a223,f44d0fd90c98a223,True,False,not recorded
+JVASP-12023_3d_opt,ok,cda23875404a9b0e,cda23875404a9b0e,True,False,
+JVASP-27958_2d_opt_vac10,ok,30c7df83e5312f9d,30c7df83e5312f9d,True,False,not recorded
+JVASP-27957_2d_opt_vac10,ok,8837a9eefcdc7873,8837a9eefcdc7873,True,False,not recorded
+JVASP-14432_2d_opt_vac10,ok,ab2e1349a684af10,ab2e1349a684af10,True,False,not recorded
+JVASP-27955_2d_opt_vac10,ok,5a5d16e3b29ac7ab,5a5d16e3b29ac7ab,True,False,not recorded
+JVASP-27956_2d_opt_vac10,ok,b78a441e43226a72,b78a441e43226a72,True,False,not recorded
+JVASP-27954_2d_opt_vac10,ok,60c988188edf9f77,60c988188edf9f77,True,False,not recorded
+JVASP-27958_2d_opt_ecut80,ok,880d0f453a649ddb,880d0f453a649ddb,True,False,not recorded
+JVASP-4119_3d_opt_ecut80,ok,501e5bb2fe621cfe,501e5bb2fe621cfe,True,False,
+JVASP-27957_2d_opt_ecut80,ok,5daf1591e65e5041,5daf1591e65e5041,True,False,not recorded
+JVASP-8705_3d_opt_ecut80,ok,af575816b445547e,af575816b445547e,True,False,
+JVASP-14432_2d_opt_ecut80,ok,4d491c7d90137a05,4d491c7d90137a05,True,False,not recorded
+JVASP-12038_3d_opt_ecut80,ok,c553c43145af716b,c553c43145af716b,True,False,not recorded
+JVASP-27955_2d_opt_ecut80,ok,c4b7b0b7da3696d8,c4b7b0b7da3696d8,True,False,not recorded
+JVASP-13094_3d_opt_ecut80,ok,b7697ecd7e911d35,b7697ecd7e911d35,True,False,not recorded
+JVASP-27956_2d_opt_ecut80,ok,820048115a877729,820048115a877729,True,False,not recorded
+JVASP-13095_3d_opt_ecut80,ok,a80ce703175920cf,a80ce703175920cf,True,False,not recorded
+JVASP-27954_2d_opt_ecut80,ok,49d88193bc869888,49d88193bc869888,True,False,not recorded
+JVASP-13093_3d_opt_ecut80,ok,327faf4ce7fe6144,327faf4ce7fe6144,True,False,not recorded
+JVASP-27958_2d_opt_diag_e60_d16,ok,d5408a5b58d9fc8c,d5408a5b58d9fc8c,True,True,david
+JVASP-27958_2d_opt_diag_e120_d4,ok,86394db3f218013b,86394db3f218013b,True,False,not recorded
+JVASP-27958_2d_opt_ecut100,ok,f7bb0fee7a0b10cf,f7bb0fee7a0b10cf,True,False,not recorded
+JVASP-27958_2d_opt_ecut120,ok,3605d3df654fa7e3,3605d3df654fa7e3,True,True,david
+JVASP-27958_2d_opt_ecut150,ok,e685b6271536b350,e685b6271536b350,True,False,david
+JVASP-27958_2d_opt_ecut180,ok,ce79d0a6d2899bf9,ce79d0a6d2899bf9,True,False,david
+JVASP-27957_2d_opt_ecut100,ok,1bb7c56b6994c71b,1bb7c56b6994c71b,True,False,not recorded
+JVASP-27957_2d_opt_ecut120,ok,57dd75321b80baa0,57dd75321b80baa0,True,False,not recorded
+JVASP-27957_2d_opt_ecut150,ok,60e441d8def0e3b4,60e441d8def0e3b4,True,False,not recorded
+JVASP-27957_2d_opt_ecut180,ok,ec93e4e0ca4a2210,ec93e4e0ca4a2210,True,False,david
+JVASP-14432_2d_opt_ecut100,ok,cc000c1a2aebb8ec,cc000c1a2aebb8ec,True,False,david
+JVASP-14432_2d_opt_ecut120,ok,bcf992ba9ede47e1,bcf992ba9ede47e1,True,False,david
+JVASP-14432_2d_opt_ecut150,ok,f856d4e083138772,f856d4e083138772,True,False,david
+JVASP-27955_2d_opt_ecut100,ok,7e9dc1c299d6aa60,7e9dc1c299d6aa60,True,False,not recorded
+JVASP-27955_2d_opt_ecut120,ok,d7f0f291235fb621,d7f0f291235fb621,True,False,not recorded
+JVASP-27955_2d_opt_ecut150,ok,1030ff9a5805ee82,1030ff9a5805ee82,True,False,not recorded
+JVASP-27955_2d_opt_ecut180,ok,26c117f1d53c956e,26c117f1d53c956e,True,False,david
+JVASP-27956_2d_opt_ecut100,ok,5dbb6db42870d2de,5dbb6db42870d2de,True,False,not recorded
+JVASP-27956_2d_opt_ecut120,ok,e719153acd330085,e719153acd330085,True,False,not recorded
+JVASP-27956_2d_opt_ecut150,ok,44179fe0452b9e08,44179fe0452b9e08,True,False,not recorded
+JVASP-27956_2d_opt_ecut180,ok,aade5978e93ed3f9,aade5978e93ed3f9,True,False,david
+JVASP-27954_2d_opt_ecut100,ok,acd138b93e842eda,acd138b93e842eda,True,False,not recorded
+JVASP-27954_2d_opt_ecut120,ok,fe1995aa8409c429,fe1995aa8409c429,True,False,not recorded
+JVASP-27954_2d_opt_ecut150,ok,05fcfadf6d5b9b36,05fcfadf6d5b9b36,True,True,david
+JVASP-27954_2d_opt_ecut180,ok,0ce74cdf6ad85f0b,0ce74cdf6ad85f0b,True,False,david
+JVASP-27958_2d_opt_ecut180_vac10,ok,16b06a14f6c7afe9,16b06a14f6c7afe9,True,False,paro
+JVASP-27957_2d_opt_ecut180_vac10,ok,4487b92ea53ffecc,4487b92ea53ffecc,True,False,david
+JVASP-14432_2d_opt_ecut150_vac10,ok,8bba9632d8f9d7c9,8bba9632d8f9d7c9,True,False,david
+JVASP-27955_2d_opt_ecut180_vac10,ok,d4b55687dbfba204,d4b55687dbfba204,True,False,david
+JVASP-27956_2d_opt_ecut180_vac10,ok,5b5d998d02d81357,5b5d998d02d81357,True,False,david
+JVASP-27954_2d_opt_ecut180_vac10,ok,c1da37e7b8a5c7be,c1da37e7b8a5c7be,True,False,david
+JVASP-27958_2d_pbe_spin,ok,32d68cca48a81826,32d68cca48a81826,True,False,
+JVASP-27958_2d_pbe_spin_m2,ok,e9e4f7050f2eb2df,e9e4f7050f2eb2df,True,False,
+JVASP-4119_3d_pbe_spin,ok,d408b5727654137c,d408b5727654137c,True,False,
+JVASP-4119_3d_pbe_spin_m2,ok,dec6ceafeb2e96ca,dec6ceafeb2e96ca,True,False,
+JVASP-27957_2d_pbe_spin,ok,7de585a0b7cef323,7de585a0b7cef323,True,False,
+JVASP-27957_2d_pbe_spin_m2,ok,a089e4fe81bda01e,a089e4fe81bda01e,True,False,
+JVASP-8705_3d_pbe_spin,ok,18c27ae39ca3b1f8,18c27ae39ca3b1f8,True,False,
+JVASP-8705_3d_pbe_spin_m2,ok,a10349edf31b31b0,a10349edf31b31b0,True,False,
+JVASP-14432_2d_pbe_spin,ok,2dfe6908be290443,2dfe6908be290443,True,False,
+JVASP-14432_2d_pbe_spin_m2,failed,d998e4bc1bf6e320,d998e4bc1bf6e320,True,False,
+JVASP-12038_3d_pbe_spin,ok,5f011276f685211d,5f011276f685211d,True,False,
+JVASP-12038_3d_pbe_spin_m2,ok,0bcc2cf2866d2fc2,0bcc2cf2866d2fc2,True,False,
+JVASP-27955_2d_pbe_spin,ok,f035e7c335ac76f0,f035e7c335ac76f0,True,False,
+JVASP-27955_2d_pbe_spin_m2,ok,2d31c912f85a6897,2d31c912f85a6897,True,False,
+JVASP-13094_3d_pbe_spin,ok,3b6f90c3d9b77608,3b6f90c3d9b77608,True,False,
+JVASP-13094_3d_pbe_spin_m2,ok,bfaf8a478e810060,bfaf8a478e810060,True,False,
+JVASP-27956_2d_pbe_spin,ok,4bd4cd11fdf7b498,4bd4cd11fdf7b498,True,False,
+JVASP-27956_2d_pbe_spin_m2,ok,ee7112713c7dd067,ee7112713c7dd067,True,False,
+JVASP-13095_3d_pbe_spin,ok,cd3f6a28d21088a8,cd3f6a28d21088a8,True,False,
+JVASP-13095_3d_pbe_spin_m2,ok,f142353abdaa0aee,f142353abdaa0aee,True,False,
+JVASP-27954_2d_pbe_spin,ok,59186aed89133554,59186aed89133554,True,False,
+JVASP-27954_2d_pbe_spin_m2,ok,15a531d176f8b7e6,15a531d176f8b7e6,True,False,
+JVASP-13093_3d_pbe_spin,ok,6d81b4e3e28c8995,6d81b4e3e28c8995,True,False,
+JVASP-13093_3d_pbe_spin_m2,ok,9fa03281578df99f,9fa03281578df99f,True,False,
+JVASP-19999_2d_opt_ecut80,ok,cdd6700bf4b565f5,cdd6700bf4b565f5,True,False,not recorded
+JVASP-27758_2d_opt_ecut80,ok,f9b8fc3273349548,f9b8fc3273349548,True,False,
+JVASP-27758_2d_opt_ecut100,ok,de922985130fe841,de922985130fe841,True,False,
+JVASP-6769_2d_opt_ecut80,ok,a7a3f56b4f42a860,a7a3f56b4f42a860,True,False,not recorded
+JVASP-6271_2d_opt_ecut80,ok,90c72c079ef6dc35,90c72c079ef6dc35,True,False,not recorded
+JVASP-6271_2d_opt_ecut100,ok,eef82aac18d8dd4e,eef82aac18d8dd4e,True,False,david
+JVASP-60505_2d_opt_ecut80,ok,1a936ea24a97ce6c,1a936ea24a97ce6c,True,False,not recorded
+JVASP-60505_2d_opt_ecut100,ok,1640c4f9d624feb1,1640c4f9d624feb1,True,False,david
+JVASP-27899_2d_opt_ecut80,ok,1cc940cd07edcb5f,1cc940cd07edcb5f,True,False,not recorded
+JVASP-27899_2d_opt_ecut100,ok,608ae933892acc44,608ae933892acc44,True,False,david
+JVASP-60555_2d_opt_ecut80,ok,f6c3d5ec0179279e,f6c3d5ec0179279e,True,False,not recorded
+JVASP-76567_2d_opt_ecut80,ok,6ead87452f64218c,6ead87452f64218c,True,False,
+JVASP-76567_2d_opt_ecut100,ok,3c36e726bdedc0a5,3c36e726bdedc0a5,True,False,
+JVASP-161_3d_opt_ecut80,ok,1c2a72e5b823c436,1c2a72e5b823c436,True,False,
+JVASP-12110_3d_opt_ecut80,ok,2d47bdd4954cc990,2d47bdd4954cc990,True,False,not recorded
+JVASP-5485_3d_opt_ecut80,ok,ee0d36102022e386,ee0d36102022e386,True,False,not recorded
+JVASP-13787_3d_opt_ecut80,ok,46afb8783d510239,46afb8783d510239,True,False,not recorded
+JVASP-29793_3d_opt_ecut80,ok,ccdb47b3fb234b80,ccdb47b3fb234b80,True,False,not recorded
+JVASP-12585_3d_opt_ecut80,ok,c9d4fd7aeb1eef49,c9d4fd7aeb1eef49,True,False,not recorded
+JVASP-12050_3d_opt_ecut80,ok,420261ecdcbd5277,420261ecdcbd5277,True,False,not recorded
+JVASP-14163_3d_opt_ecut80,ok,93a3bcfe9b8be203,93a3bcfe9b8be203,True,False,not recorded
+JVASP-76608_2d_opt,ok,560c0f68685db60b,560c0f68685db60b,True,False,not recorded
+JVASP-30175_3d_opt,ok,9cad9fa42892db8a,9cad9fa42892db8a,True,False,not recorded
+JVASP-75380_2d_opt,ok,34631ef2bd092d7b,34631ef2bd092d7b,True,False,not recorded
+JVASP-36723_3d_opt,ok,761f621dedca2e92,761f621dedca2e92,True,False,not recorded
+JVASP-28262_2d_opt,ok,7ab078f21e966202,7ab078f21e966202,True,False,
+JVASP-30453_3d_opt,ok,b39bcd9bda5aba31,b39bcd9bda5aba31,True,False,
+JVASP-75287_2d_opt,ok,f8d79033c01672db,f8d79033c01672db,True,False,
+JVASP-30176_3d_opt,ok,b0d505f758e76028,b0d505f758e76028,True,False,not recorded
+JVASP-75138_2d_opt,ok,33919e11b6a27ec3,33919e11b6a27ec3,True,False,not recorded
+JVASP-29262_3d_opt,ok,0e606475b3078639,0e606475b3078639,True,False,not recorded
+JVASP-76608_2d_opt_ecut80,ok,6a48a1606c57a879,6a48a1606c57a879,True,False,not recorded
+JVASP-76608_2d_opt_ecut100,ok,cec7c1c664b83c87,cec7c1c664b83c87,True,False,david
+JVASP-75380_2d_opt_ecut80,ok,0fe86c399a4939e6,0fe86c399a4939e6,True,False,
+JVASP-75380_2d_opt_ecut100,ok,c4d9bb8ff0276b42,c4d9bb8ff0276b42,True,False,david
+JVASP-28262_2d_opt_ecut80,ok,7934f09e25c1b848,7934f09e25c1b848,True,False,
+JVASP-75287_2d_opt_ecut80,ok,2a401f8a96b7f097,2a401f8a96b7f097,True,False,
+JVASP-75287_2d_opt_ecut100,ok,b7d471144e6ddbb6,b7d471144e6ddbb6,True,False,
+JVASP-75138_2d_opt_ecut80,ok,e398b0180e859c3d,e398b0180e859c3d,True,False,
+JVASP-30175_3d_opt_ecut80,ok,6d4250f86c4bfe72,6d4250f86c4bfe72,True,False,not recorded
+JVASP-36723_3d_opt_ecut80,ok,51b50cd953dba26e,51b50cd953dba26e,True,False,
+JVASP-30453_3d_opt_ecut80,ok,7c623499b321d63d,7c623499b321d63d,True,False,
+JVASP-30176_3d_opt_ecut80,ok,acf84012963161bc,acf84012963161bc,True,False,not recorded
+JVASP-29262_3d_opt_ecut80,ok,373a526e66503b82,373a526e66503b82,True,False,not recorded
+JVASP-6271_2d_pbe,ok,9804c639a4f49f1f,9804c639a4f49f1f,True,False,david
+JVASP-13787_3d_pbe,ok,85c6d9f353ba16c4,85c6d9f353ba16c4,True,False,david
+JVASP-6271_2d_pbe_ecut80,ok,105cd2dc86b50f2f,105cd2dc86b50f2f,True,False,david
+JVASP-6271_2d_pbe_ecut100,ok,c2f0477043cec36e,c2f0477043cec36e,True,False,david
+JVASP-13787_3d_pbe_ecut80,ok,5e03bbc6f53dd583,5e03bbc6f53dd583,True,False,david
+JVASP-6271_2d_vdwdf,ok,b51ed2364e932d1f,b51ed2364e932d1f,True,False,david
+JVASP-13787_3d_vdwdf,ok,6bff7be3ba8fa277,6bff7be3ba8fa277,True,False,david
+JVASP-6271_2d_vdwdf_ecut80,ok,f5860796aab6ea18,f5860796aab6ea18,True,False,david
+JVASP-6271_2d_vdwdf_ecut100,ok,fca7c9ca01b12bbd,fca7c9ca01b12bbd,True,False,david
+JVASP-13787_3d_vdwdf_ecut80,ok,6c0b1a7cfb3997e4,6c0b1a7cfb3997e4,True,False,david
+JVASP-6271_2d_vdwdf2,ok,2de0ece749cd903d,2de0ece749cd903d,True,False,david
+JVASP-13787_3d_vdwdf2,ok,cd5ef249ace60094,cd5ef249ace60094,True,False,david
+JVASP-6271_2d_vdwdf2_ecut80,ok,52e03c5b6653e3fe,52e03c5b6653e3fe,True,False,david
+JVASP-6271_2d_vdwdf2_ecut100,ok,5e1da1b5c5b78489,5e1da1b5c5b78489,True,False,david
+JVASP-13787_3d_vdwdf2_ecut80,ok,f3996aad161b74ab,f3996aad161b74ab,True,False,david
+JVASP-6769_2d_opt_ecut100,ok,11824982d7f0c0bd,11824982d7f0c0bd,True,False,david
+JVASP-5485_3d_pbe,ok,1aaa7d36c3fbb40d,1aaa7d36c3fbb40d,True,False,david
+JVASP-6769_2d_pbe_ecut80,ok,a5b0d96fc25a76a7,a5b0d96fc25a76a7,True,False,david
+JVASP-6769_2d_pbe_ecut100,ok,ea2ae93afc2af1de,ea2ae93afc2af1de,True,False,david
+JVASP-5485_3d_pbe_ecut80,ok,4eac4efe0ce8b3dd,4eac4efe0ce8b3dd,True,False,david
+JVASP-6769_2d_vdwdf,ok,cfdfc35bc6963732,cfdfc35bc6963732,True,False,david
+JVASP-5485_3d_vdwdf,ok,7fea21ad0feae9bc,7fea21ad0feae9bc,True,False,david
+JVASP-6769_2d_vdwdf_ecut80,ok,07295385a2f56651,07295385a2f56651,True,False,david
+JVASP-6769_2d_vdwdf_ecut100,ok,c01460734e2deac5,c01460734e2deac5,True,False,david
+JVASP-5485_3d_vdwdf_ecut80,ok,1b941e2ab8514fb8,1b941e2ab8514fb8,True,False,david
+JVASP-6769_2d_vdwdf2,ok,3d7c31fd54f58df6,3d7c31fd54f58df6,True,False,david
+JVASP-5485_3d_vdwdf2,ok,b5cbaa27966fffd1,b5cbaa27966fffd1,True,False,david
+JVASP-6769_2d_vdwdf2_ecut80,ok,2b167435ac2a9e0b,2b167435ac2a9e0b,True,False,
+JVASP-6769_2d_vdwdf2_ecut100,ok,89cf596db20e50a3,89cf596db20e50a3,True,False,david
+JVASP-5485_3d_vdwdf2_ecut80,ok,52e207312f72b402,52e207312f72b402,True,False,david
+JVASP-20007_2d_opt_ecut80,ok,714df43a73d26105,714df43a73d26105,True,False,david
+JVASP-20007_2d_opt_ecut100,ok,1351fe3e185de2cc,1351fe3e185de2cc,True,False,
+JVASP-170_3d_opt_ecut80,ok,eb2471de021fda85,eb2471de021fda85,True,False,
+JVASP-20007_2d_pbe,ok,b95172df99b8ae57,b95172df99b8ae57,True,False,david
+JVASP-170_3d_pbe,ok,cc4ffe02681fe65c,cc4ffe02681fe65c,True,False,david
+JVASP-20007_2d_pbe_ecut80,ok,8d3cab0e896328c6,8d3cab0e896328c6,True,False,
+JVASP-20007_2d_pbe_ecut100,ok,d96bb3a6d2203484,d96bb3a6d2203484,True,False,
+JVASP-170_3d_pbe_ecut80,ok,8fe53fec6e6f00c6,8fe53fec6e6f00c6,True,False,david
+JVASP-20007_2d_vdwdf,ok,22ea88dfeb92bfc5,22ea88dfeb92bfc5,True,False,
+JVASP-170_3d_vdwdf,ok,04fca756f7f56698,04fca756f7f56698,True,False,
+JVASP-20007_2d_vdwdf_ecut80,ok,ed013f39ee4a6ddc,ed013f39ee4a6ddc,True,False,
+JVASP-20007_2d_vdwdf_ecut100,ok,52cd523cd57481ce,52cd523cd57481ce,True,False,
+JVASP-170_3d_vdwdf_ecut80,ok,68fa6cd2feccf5c3,68fa6cd2feccf5c3,True,False,
+JVASP-20007_2d_vdwdf2,ok,570fcb5ad1379a39,570fcb5ad1379a39,True,False,david
+JVASP-170_3d_vdwdf2,ok,3aafe45bc33638c6,3aafe45bc33638c6,True,False,
+JVASP-20007_2d_vdwdf2_ecut80,ok,3a726d676cb3a5c6,3a726d676cb3a5c6,True,False,
+JVASP-20007_2d_vdwdf2_ecut100,ok,250c36aaf6efd278,250c36aaf6efd278,True,False,david
+JVASP-170_3d_vdwdf2_ecut80,ok,7c725a4b817bcf6f,7c725a4b817bcf6f,True,False,
+JVASP-27958_2d_pbe,ok,f3998b9fc9bc7f2c,f3998b9fc9bc7f2c,True,False,david
+JVASP-4119_3d_pbe,ok,c786e78063175e5b,c786e78063175e5b,True,False,
+JVASP-27958_2d_pbe_ecut80,ok,94a6e13e43dc7534,94a6e13e43dc7534,True,False,david
+JVASP-27958_2d_pbe_ecut100,ok,e81623856f6513a5,e81623856f6513a5,True,False,david
+JVASP-27958_2d_pbe_ecut120,ok,70d1a6937c4e1f53,70d1a6937c4e1f53,True,True,david
+JVASP-27958_2d_pbe_ecut150,ok,9ab2e730bdbbce85,9ab2e730bdbbce85,True,False,david
+JVASP-27958_2d_pbe_ecut180,ok,0d78fe2e56f2b639,0d78fe2e56f2b639,True,False,david
+JVASP-4119_3d_pbe_ecut80,ok,29d52780c0326b14,29d52780c0326b14,True,False,
+JVASP-27958_2d_vdwdf,ok,9e1074120e939036,9e1074120e939036,True,False,david
+JVASP-4119_3d_vdwdf,ok,b1e063b512e4605a,b1e063b512e4605a,True,False,
+JVASP-27958_2d_vdwdf_ecut80,ok,8d892cdd112ab153,8d892cdd112ab153,True,False,david
+JVASP-27958_2d_vdwdf_ecut100,ok,af2f172eeec8cb9e,af2f172eeec8cb9e,True,False,david
+JVASP-27958_2d_vdwdf_ecut120,ok,1dd28afa9aa1b55d,1dd28afa9aa1b55d,True,True,david
+JVASP-27958_2d_vdwdf_ecut150,ok,57a35492827bbe70,57a35492827bbe70,True,False,david
+JVASP-27958_2d_vdwdf_ecut180,ok,b9e0c74bba207363,b9e0c74bba207363,True,False,david
+JVASP-4119_3d_vdwdf_ecut80,ok,6613f31f64339adc,6613f31f64339adc,True,False,
+JVASP-27958_2d_vdwdf2,ok,09af6f7b27b45325,09af6f7b27b45325,True,False,david
+JVASP-4119_3d_vdwdf2,ok,62cde975fd6d173c,62cde975fd6d173c,True,False,
+JVASP-27958_2d_vdwdf2_ecut80,ok,12cbeaab49620a8a,12cbeaab49620a8a,True,False,david
+JVASP-27958_2d_vdwdf2_ecut100,ok,a1e8a4ad4a805aad,a1e8a4ad4a805aad,True,False,david
+JVASP-27958_2d_vdwdf2_ecut120,ok,67b5bf0f8d407439,67b5bf0f8d407439,True,True,david
+JVASP-27958_2d_vdwdf2_ecut150,ok,0aee262e31d3508d,0aee262e31d3508d,True,False,david
+JVASP-27958_2d_vdwdf2_ecut180,ok,49ddbd4c312bc4d7,49ddbd4c312bc4d7,True,False,david
+JVASP-4119_3d_vdwdf2_ecut80,ok,2ae17b7de9862b60,2ae17b7de9862b60,True,False,

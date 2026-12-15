@@ -1,0 +1,7 @@
+parent_class,n,frac_delta_positive,median_delta,sd_delta
+2D-bulk,444,0.804,0.194,0.761
+intercalated ion,117,0.41,-0.151,1.223
+3D-bulk,54,0.63,0.264,0.747
+0D-bulk,38,0.605,0.076,1.127
+1D-bulk,30,0.633,0.118,0.491
+na,1,1.0,3.14,

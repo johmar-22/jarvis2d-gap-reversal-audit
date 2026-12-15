@@ -1,0 +1,4 @@
+scheme,delta_R2,delta_MAE,gap_R2
+random 5-fold,0.235,0.358,0.723
+chemistry-blocked,0.01,0.417,0.582
+random minus blocked,0.225,-0.059,0.141

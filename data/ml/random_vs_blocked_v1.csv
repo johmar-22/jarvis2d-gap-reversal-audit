@@ -1,0 +1,4 @@
+baseline,random_R2,blocked_R2,R2_drop,random_MAE,blocked_MAE,MAE_inflation
+a_delta_zero,-0.049,-0.295,0.246,0.489,0.496,0.007
+b_linear_rescale,0.186,0.017,0.169,0.47,0.488,0.018
+c_no_parent_gb,0.309,-0.242,0.551,0.388,0.492,0.104

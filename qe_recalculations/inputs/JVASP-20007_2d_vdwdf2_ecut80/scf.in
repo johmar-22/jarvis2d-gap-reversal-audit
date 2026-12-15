@@ -1,0 +1,38 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'j01'
+  outdir = './tmp'
+  pseudo_dir = './pseudo'
+  verbosity = 'high'
+  disk_io = 'low'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 3
+  ntyp = 2
+  ecutwfc = 80.0000
+  ecutrho = 640.0000
+  input_dft = 'vdw-df2'
+  nspin = 1
+  occupations = 'fixed'
+/
+&ELECTRONS
+  conv_thr = 1.0e-08
+  mixing_beta = 0.3
+  mixing_mode = 'plain'
+  electron_maxstep = 300
+  diagonalization = 'david'
+/
+ATOMIC_SPECIES
+  Mg 24.3050 Mg.pbe-spnl-kjpaw_psl.1.0.0.UPF
+  Cl 35.4530 Cl.pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+      3.6413206868    -0.0000152908     0.0000000000
+     -1.8206735856     3.1534687848     0.0000000000
+      0.0000000000     0.0000000000    29.7220000000
+ATOMIC_POSITIONS crystal
+  Mg   0.3333393623   0.6666608699   0.5000425075
+  Cl   0.6666675672   0.3333313346   0.4537798496
+  Cl   0.9999933126   0.0000066875   0.5462201504
+K_POINTS automatic
+  12 12 1 0 0 0

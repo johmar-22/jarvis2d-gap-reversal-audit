@@ -1,0 +1,3 @@
+set,n,frac_delta_positive,median_delta,sd_delta
+all primary,444,0.804,0.194,0.761
+clean,353,0.824,0.229,0.697

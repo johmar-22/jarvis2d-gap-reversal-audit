@@ -1,0 +1,90 @@
+{
+ "id": "JVASP-5485_3d_vdwdf2",
+ "jid": "JVASP-5485",
+ "side": "3d",
+ "xc": "vdw-df2",
+ "ecut": 60.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": false,
+ "status": "ok",
+ "reason": null,
+ "hash": "b5cbaa27966fffd1",
+ "kmesh": "12x12x4",
+ "natoms": 6,
+ "vacuum_widths": [
+  1.237,
+  1.237,
+  3.407
+ ],
+ "cell": [
+  [
+   2.14263,
+   -3.711143,
+   0.0
+  ],
+  [
+   2.14263,
+   3.711143,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   13.750837
+  ]
+ ],
+ "upf": {
+  "Cd": "Cd.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "I": "I.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "engine": "e08",
+ "scf_attempt": "1: beta 0.3 plain david",
+ "scf_outcomes": [
+  "scf0: converged (4 min)"
+ ],
+ "nelec": 52.0,
+ "etot_ry": -2326.708872493758,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 6,
+ "nscf_outcomes": [
+  "david: ok"
+ ],
+ "nscf_recheck": {
+  "nbnd": 43,
+  "diagonaliser": "david",
+  "warnings": 7,
+  "edge_shift": 4.787281682183675e-13,
+  "ladder_shift": 8.388845174067683e-12,
+  "gap_first": 2.0085906013422115,
+  "gap_more_bands": 2.008590601342668
+ },
+ "nbnd": 43,
+ "gap": 2.008590601342668,
+ "vbm": 3.8376247256368554,
+ "cbm": 5.846215326979523,
+ "direct": false,
+ "k_vbm": [
+  0.166666632334682,
+  0.09622505147213385,
+  0.0
+ ],
+ "k_cbm": [
+  -0.4999998970040461,
+  -0.2886751544164016,
+  0.0
+ ],
+ "ladder": [
+  2.008590601342668,
+  2.272675097017384,
+  4.51039969773454,
+  4.548498447281807,
+  5.646567639731662,
+  5.853751516696352
+ ],
+ "nk_irr": 57,
+ "homo_xml": 3.8376247256368554,
+ "lumo_xml": 5.846215326979523,
+ "seconds": 540.976765871048
+}

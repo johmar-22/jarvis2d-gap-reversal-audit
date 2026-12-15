@@ -1,0 +1,67 @@
+compound,side,jid,status,obtained,encut_incar,encut_outcar,encut_vasprun,encut_snapshot,zip_sha256,url
+AlClO,2D,JVASP-6271,ok,downloaded,750.0,750.0,750.0,800.0,b0be5bb3b0df0ef75783cec0ed28025aad70dd9188a71e4816247803c8f0374c,https://ndownloader.figshare.com/files/23128172
+AlClO,3D,JVASP-13787,ok,downloaded,750.0,750.0,750.0,800.0,b79b0193ca1724e6beaeea02b8bd89b4d51536929b2127b2ee213c04fb57f1a1,https://ndownloader.figshare.com/files/23198885
+AlH3O3,2D,JVASP-60505,ok,downloaded,750.0,750.0,750.0,1250.0,d81367a42d4e1e77509351824ceb1a55de5623149396756c177fd419867cd891,https://ndownloader.figshare.com/files/23474810
+AlH3O3,3D,JVASP-29793,ok,downloaded,1200.0,1200.0,1200.0,,df3f6f30572b81b2d30c50962d1dbaf7b82d0774f76b6a47eafc2744fe4cfc08,https://ndownloader.figshare.com/files/23326322
+AlHO2,2D,JVASP-14432,ok,downloaded,1150.0,1150.0,1150.0,1200.0,4245564b527db195cba91b5f982ed3239bd6ee879917c7d9806235b301175a49,https://ndownloader.figshare.com/files/23216087
+AlHO2,3D,JVASP-12038,ok,downloaded,1150.0,1150.0,1150.0,1200.0,5910bf5b99f3b2b7e5db7f2a007e237994335433a52478979c58a9bac5b8a157,https://ndownloader.figshare.com/files/23199092
+As2S3,2D,JVASP-76567,ok,downloaded,600.0,600.0,600.0,650.0,8ae6e559c576fadbb0d4a99e0d13411d3f355f0c45de4dcd7f79754b98988a33,https://ndownloader.figshare.com/files/23502257
+As2S3,3D,JVASP-14163,ok,downloaded,750.0,750.0,750.0,800.0,e6e66e320288c5112662915e22826894fe97851e8c4af09172374309a7b2b668,https://ndownloader.figshare.com/files/23215610
+BN,2D,JVASP-77700,ok,downloaded,1150.0,1150.0,1150.0,1200.0,48d8081ca4817b167c7434d6b4c5319c676cf9845c1dc1ab9e4d343f279dad50,https://ndownloader.figshare.com/files/23505635
+BN,3D,JVASP-29590,ok,downloaded,1100.0,1100.0,1100.0,1150.0,f69d5dbd55fcbb4ad79456f71c2cf9301f380d549077defeefacd3f56193e9e9,https://ndownloader.figshare.com/files/23325584
+Bi2SeO5,2D,JVASP-75138,no DFT-SCF archive listed,,,,,1350.0,,
+Bi2SeO5,3D,JVASP-29262,ok,downloaded,1300.0,1300.0,1300.0,1350.0,41d49dcb9de4d8bfe55e43e5a3843f0912dfac72dd1a29c471aa7bb94e8489cf,https://ndownloader.figshare.com/files/23323523
+CdBr2,2D,JVASP-76511,ok,downloaded,500.0,500.0,500.0,500.0,c4803e700a1533b14ea086f8c275118f3d8d0d815bc65894b88b86682000fa6a,https://ndownloader.figshare.com/files/23502149
+CdBr2,3D,JVASP-22646,ok,downloaded,500.0,500.0,500.0,500.0,20f00baa98e6b11aa110ea9549b7573178d959e2469004e961e83a270c0e8a07,https://ndownloader.figshare.com/files/23286554
+CdI2,2D,JVASP-6769,ok,downloaded,500.0,500.0,500.0,500.0,2e0df42568467e8e48dd0101c4db89a9ff5a70795c0b5b29858b9f896752b057,https://ndownloader.figshare.com/files/23129720
+CdI2,3D,JVASP-5485,ok,downloaded,550.0,550.0,550.0,600.0,e08f6525100f536396a1c0875ba55ba6ca0ed3e269ef81f98c614b9ce0c3b3f6,https://ndownloader.figshare.com/files/23132678
+CdS,2D,JVASP-75061,no DFT-SCF archive listed,,,,,3800.0,,
+CdS,3D,JVASP-28393,ok,downloaded,550.0,550.0,550.0,600.0,84d765d1f046c7b375dba5e6e1c7d880d6f9dee7512655ba331217702743ffb8,https://ndownloader.figshare.com/files/23308505
+CoH2O2,2D,JVASP-28106,ok,downloaded,1100.0,1100.0,1100.0,1150.0,ba09e98a24165f7cf26f49cd54d2a2ccac04b9cdb1c41f319d5aab3a95e1a93a,https://ndownloader.figshare.com/files/23292113
+CoH2O2,3D,JVASP-29815,ok,downloaded,850.0,850.0,850.0,900.0,59fc1ddf9c3d97622f434af07a5b567f1ec0f20046efb9743f6d745df5ff43a4,https://ndownloader.figshare.com/files/23326409
+FeCl2,2D,JVASP-60480,ok,downloaded,600.0,600.0,600.0,650.0,2117f2a2abac0d03f8b7e8add6a622ed430f707be203578267505f68d6931ae4,https://ndownloader.figshare.com/files/23474567
+FeCl2,3D,JVASP-29657,ok,downloaded,600.0,600.0,600.0,650.0,0fec1fce6073ed91271e946b3ae658e157c0c8bc8e12d58624a06e8a63901043,https://ndownloader.figshare.com/files/23325881
+GaHO2,2D,JVASP-28262,ok,downloaded,1150.0,1150.0,1150.0,1200.0,6491f90a834037f166f29fdcfa6872334888a53abd1f88a41570d255610cf829,https://ndownloader.figshare.com/files/23308202
+GaHO2,3D,JVASP-30453,no DFT-SCF archive listed,,,,,,,
+Ge2Te,2D,JVASP-13647,ok,downloaded,500.0,500.0,500.0,500.0,8c2b613913ca005f4a1c1c1ddb79795f4864926518523f206ccd4ab896aafb10,https://ndownloader.figshare.com/files/23198405
+Ge2Te,3D,JVASP-1157,ok,downloaded,500.0,500.0,500.0,500.0,6cecdc57e5e1e409be649e3657e47a896b43fd5e07f7b4548b0a84c0d5030ff8,https://ndownloader.figshare.com/files/23127491
+HfNCl,2D,JVASP-27758,ok,downloaded,850.0,850.0,850.0,900.0,320614d492f0c5c958716edb12cdd5b5decc678ac3d48f7c8935a464e1b1ec48,https://ndownloader.figshare.com/files/23291582
+HfNCl,3D,JVASP-12110,ok,downloaded,850.0,850.0,850.0,900.0,79663de804c7e1537297795a5e7deb4e7f157753bde824344df894edb5a2917f,https://ndownloader.figshare.com/files/23188709
+K2PdO2,2D,JVASP-27996,ok,downloaded,700.0,700.0,700.0,750.0,65c54c0ffda1976e3a854d48ca04e9579077be3b665d5bcc6d0261966065847f,https://ndownloader.figshare.com/files/23292023
+K2PdO2,3D,JVASP-22560,ok,downloaded,750.0,750.0,750.0,800.0,487cd37c9827fd087229173162173ab460b54b32b415fdd9bd9d711fe8751ab0,https://ndownloader.figshare.com/files/23286185
+Mg2H2O3,2D,JVASP-27957,ok,downloaded,1000.0,1000.0,1000.0,1050.0,4169d9768b446587e782d26ff5d1ebe69db2c490d0b5f19f99089550adba7067,https://ndownloader.figshare.com/files/23291966
+Mg2H2O3,3D,JVASP-8705,ok,downloaded,1050.0,1050.0,1050.0,1100.0,5cc99aa841b7b0d72b62c1d723b6d374b6bb7852f021d8fe6fd68833f974a655,https://ndownloader.figshare.com/files/23175977
+Mg3H2O4,2D,JVASP-27956,ok,downloaded,1100.0,1100.0,1100.0,1150.0,a47dd3ee2f973a0dfdb46a3bd247ac91be5d142c61f1929745d0f14be9755d3d,https://ndownloader.figshare.com/files/23291960
+Mg3H2O4,3D,JVASP-13095,ok,downloaded,1200.0,1200.0,1200.0,1250.0,fa43647af76209e0e07d953acb7b816e330ad77489d5f3f5e74aaa01be0d89d0,https://ndownloader.figshare.com/files/23193416
+Mg4H2O5,2D,JVASP-27955,ok,downloaded,1050.0,1050.0,1050.0,1100.0,bce0b1a66fdf85298872962633a561763cfb947ead5848af3cc0f9b1f7ef58ad,https://ndownloader.figshare.com/files/23291951
+Mg4H2O5,3D,JVASP-13094,ok,downloaded,1100.0,1100.0,1100.0,1150.0,486b651442c8f5e4f6abaf66b98d1704c62a8eb80c785dc3c037aac377c03f63,https://ndownloader.figshare.com/files/23193407
+Mg5H2O6,2D,JVASP-27954,ok,downloaded,1150.0,1150.0,1150.0,1200.0,e5f2ea5518b4c93a6f9af374c67b9d50b79daddfb42c1ec647627f4c0cc4b5fd,https://ndownloader.figshare.com/files/23291945
+Mg5H2O6,3D,JVASP-13093,ok,downloaded,1150.0,1150.0,1150.0,1200.0,63afb88a604147739d91535f3a449d811901837a7e7d8cae242d3043587088ec,https://ndownloader.figshare.com/files/23193401
+MgAl2S3,2D,JVASP-6640,ok,downloaded,550.0,550.0,550.0,600.0,b2a09a6dab7ef02f877e36279166eb9f773b486d587e6e34b3761d7502a7af15,https://ndownloader.figshare.com/files/23129156
+MgAl2S3,3D,JVASP-4879,ok,downloaded,550.0,550.0,550.0,600.0,75101ad7385cb2b171a6488a822f2cd2c2d34327a1ed73c567a3fc906aeaf475,https://ndownloader.figshare.com/files/23131979
+MgBr2,2D,JVASP-6040,ok,downloaded,650.0,650.0,650.0,700.0,082b466d78a3a10c5d82ebe5def49e5b643c15a1e0a67bfa202f399a4d98a55a,https://ndownloader.figshare.com/files/23126480
+MgBr2,3D,JVASP-2068,ok,downloaded,650.0,650.0,650.0,700.0,46b0acf636b12059fe81b5a4015a7b7a8e1c00eae33c19c5c80fbc76ec42c6da,https://ndownloader.figshare.com/files/23152841
+MgCl2,2D,JVASP-20007,ok,cached zip,800.0,800.0,800.0,850.0,6da7fab798cafce23fd6b4ccebc299de38d525b269355c6f01abd00d82302e00,https://ndownloader.figshare.com/files/23280767
+MgCl2,3D,JVASP-170,ok,downloaded,750.0,750.0,750.0,800.0,c12bfa9d7e2edba4ec31ecbe099121b18125c706cfc150fdd57117212937babe,https://ndownloader.figshare.com/files/23125637
+MgH2O2,2D,JVASP-27958,ok,downloaded,800.0,800.0,800.0,850.0,ba901eabc99ef955f6c306ae3f9b6f37c1080058c4112065701a0696d01159e0,https://ndownloader.figshare.com/files/23291975
+MgH2O2,3D,JVASP-4119,ok,downloaded,900.0,900.0,900.0,950.0,7ba6a9dd921771b138881ac7f123ac5a15d259cd5d7514b4f9371e194900e9cf,https://ndownloader.figshare.com/files/23129498
+MgRe2O8,2D,JVASP-60555,ok,downloaded,750.0,750.0,750.0,1200.0,743f1195554705a64e9d23ae6243083dd04b1e764cc3bfc6c44d9906bc445deb,https://ndownloader.figshare.com/files/23474981
+MgRe2O8,3D,JVASP-12050,ok,downloaded,1150.0,1150.0,1150.0,1200.0,a4a17000d82f6865c33710dd3cbe004650ac6cd68929ba14ab4fcc6543243a26,https://ndownloader.figshare.com/files/23199134
+MnH2O2,2D,JVASP-27913,ok,downloaded,750.0,750.0,750.0,800.0,002a2a77dad860f5733da23707c0a706191eea4328f00f79a0ce0ca9004b0326,https://ndownloader.figshare.com/files/23291882
+MnH2O2,3D,JVASP-8641,ok,downloaded,800.0,800.0,800.0,850.0,65d6bb5c3b448759be505702c5f0623f1f2931790d56fa05a4dd5c201e687605,https://ndownloader.figshare.com/files/23175791
+PbBrCl,2D,JVASP-75380,no DFT-SCF archive listed,,,,,650.0,,
+PbBrCl,3D,JVASP-36723,ok,downloaded,600.0,600.0,600.0,650.0,80064c3ad2de11ccc8edc59e7326882041b83f7468f3c75a1600d9baba553198,https://ndownloader.figshare.com/files/23350907
+PbI2,2D,JVASP-19999,ok,downloaded,500.0,500.0,500.0,500.0,5c9d80d0b33a3fde590a751db6c791a56f7f3f6c850e0aeb6767929a22cc4741,https://ndownloader.figshare.com/files/23280755
+PbI2,3D,JVASP-161,ok,downloaded,500.0,500.0,500.0,500.0,1a796ca3373f548a00a2ce67ddc3cfd023e2c5a2a5202032628e80cffc5e94cb,https://ndownloader.figshare.com/files/23125619
+VCl2O,2D,JVASP-75159,no DFT-SCF archive listed,,,,,700.0,,
+VCl2O,3D,JVASP-29323,ok,downloaded,650.0,650.0,650.0,700.0,3a2abc39222b4bb7864201c1345adcf39dbfd86e1ffea9d5c66aac8d2a658021,https://ndownloader.figshare.com/files/23323934
+Y3I7O,2D,JVASP-75287,no DFT-SCF archive listed,,,,,750.0,,
+Y3I7O,3D,JVASP-30176,no DFT-SCF archive listed,,,,,1250.0,,
+YCl3,2D,JVASP-20014,ok,downloaded,850.0,850.0,850.0,900.0,f29eda9c0216e00a004fd6c75f2d8129cffee238523543ebaa3ef0d6387af6b6,https://ndownloader.figshare.com/files/23280776
+YCl3,3D,JVASP-3810,ok,downloaded,850.0,850.0,850.0,900.0,b20348239a68d3539b5f21d7b37020c3ec184bd5b851864499c0046060471e2f,https://ndownloader.figshare.com/files/23125823
+YIO,2D,JVASP-76608,ok,downloaded,800.0,800.0,800.0,850.0,d65ec00b6ee4125c5ee704f7cc6ce3e9d7aa2dced58147f12c4f2895deb8249a,https://ndownloader.figshare.com/files/23502518
+YIO,3D,JVASP-30175,no DFT-SCF archive listed,,,,,,,
+ZnCl2,2D,JVASP-27773,ok,downloaded,650.0,650.0,650.0,700.0,cc670990c6417847478950f18270db1f855b543a2ec1aa31af90db0612f668e5,https://ndownloader.figshare.com/files/23291597
+ZnCl2,3D,JVASP-12129,ok,downloaded,650.0,650.0,650.0,700.0,7cbde7deb4bf35ef53e9ac0ef0b81037ad11dba89d1f02555f92cd070c5e5024,https://ndownloader.figshare.com/files/23189042
+ZrP2H2O6,2D,JVASP-27899,ok,downloaded,1250.0,1250.0,1250.0,1300.0,b9bf122a99784c1d444468e495b2fcb1e6a368769547ebc912db91577d6c0033,https://ndownloader.figshare.com/files/23291858
+ZrP2H2O6,3D,JVASP-12585,ok,downloaded,1250.0,1250.0,1250.0,1300.0,83d00a9f673975a010927545b1490eb57af2d3158dd2f0fd98f77851fe1263dd,https://ndownloader.figshare.com/files/23194925

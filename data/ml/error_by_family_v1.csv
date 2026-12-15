@@ -1,0 +1,13 @@
+chem_family,n,MAE,median_delta,frac_positive
+hydroxide_noTM,13,1.807,-1.965,0.154
+hydroxide_TM,7,0.584,-0.454,0.286
+oxide_noTM,46,0.521,0.141,0.783
+pnictide_noTM,12,0.463,0.706,1.0
+nitride_noTM,7,0.45,0.303,0.857
+pnictide_TM,3,0.423,-0.417,0.0
+oxide_TM,53,0.421,0.138,0.792
+halide_noTM,60,0.41,0.167,0.683
+chalcogenide_noTM,62,0.386,0.476,0.903
+halide_TM,102,0.304,0.152,0.833
+chalcogenide_TM,77,0.252,0.223,0.948
+other_noTM,2,0.18,0.113,1.0

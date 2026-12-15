@@ -1,0 +1,14 @@
+Step,Pairs,Note
+Monolayers in the two-dimensional subset,1103,figshare 38521268
+Linked to a parent through the reference field,995,
+Not metallic on both sides,684,311 pairs with both members metallic removed
+Layered (2D-bulk) parent: primary set,444,Table 1
+Repeated entries removed,32,"same monolayer formula, parent and gap"
+Pairs with an f-block element removed,62,
+Implausible pair removed,1,Mg_{2}SiO_{4}
+Pairs carrying two flags,4,counted once
+Screened set,353,444 − (32 + 62 + 1 − 4)
+Δ < −τ (candidates),33,
+|Δ| ≤ τ,238,
+Δ > τ,82,
+Candidates retained by the structural audit,28,5 struck (Section 3)

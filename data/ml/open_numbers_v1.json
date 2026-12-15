@@ -1,0 +1,109 @@
+{
+  "tau_eV": 0.5317,
+  "definitions": {
+    "blocked_per_fold_R2": "R-squared computed inside each held-out chemistry-blocked fold and averaged over the five folds. \"screened_rows_inside_primary_folds\" restricts the primary-set out-of-fold predictions to rows with is_clean; \"screened_set_own_folds\" rebuilds GroupKFold on the screened rows alone.",
+    "improvement_over_parent": "Per outer chemistry-blocked fold, mean|delta_true| minus the configuration mean absolute error from models_v1.csv; mean over five folds with a two-sided 95 per cent Student-t interval on four degrees of freedom."
+  },
+  "blocked_per_fold_R2": {
+    "primary_set": 0.0103,
+    "screened_rows_inside_primary_folds": 0.0232,
+    "screened_set_own_folds": 0.0702,
+    "per_fold_primary": [
+      0.0079,
+      0.1022,
+      0.0202,
+      -0.1278,
+      0.0489
+    ],
+    "per_fold_screened_inside_primary": [
+      0.0101,
+      0.0837,
+      0.058,
+      -0.0966,
+      0.0607
+    ]
+  },
+  "improvement_over_parent": {
+    "n_configurations": 30,
+    "n_with_interval_excluding_zero": 5,
+    "best_tag": "clean|AB",
+    "best_model": "lgbm",
+    "best_mean_eV": 0.1086,
+    "best_ci": [
+      0.0175,
+      0.1998
+    ]
+  },
+  "auc": {
+    "published": [
+      0.661,
+      0.5563,
+      0.7583
+    ],
+    "relabelled": [
+      0.7017,
+      0.5762,
+      0.8251
+    ],
+    "n_relabelled": 16,
+    "n_boot": 2000,
+    "seed": 42,
+    "archived_published": [
+      0.661,
+      0.557,
+      0.7593
+    ]
+  },
+  "spin_correction_across_control": {
+    "columns": [
+      "group",
+      "regime",
+      "jid_2d",
+      "jid_3d",
+      "formula",
+      "delta_stored",
+      "2d_status",
+      "2d_archive",
+      "2d_nspin",
+      "2d_nocc",
+      "2d_split",
+      "2d_magnetic",
+      "2d_occ_int",
+      "2d_gap_lo",
+      "2d_gap_hi",
+      "2d_published",
+      "2d_stored",
+      "2d_reproduces",
+      "3d_status",
+      "3d_archive",
+      "3d_nspin",
+      "3d_nocc",
+      "3d_split",
+      "3d_magnetic",
+      "3d_occ_int",
+      "3d_gap_lo",
+      "3d_gap_hi",
+      "3d_published",
+      "3d_stored",
+      "3d_reproduces",
+      "nonmag",
+      "defect_2d",
+      "defect_3d",
+      "gap2d_corr",
+      "gap3d_corr",
+      "delta_corr",
+      "still_anom",
+      "was_anom"
+    ],
+    "n_rows": 50,
+    "published_col": "delta_stored",
+    "corrected_col": "delta_corr",
+    "n_with_both": 50,
+    "median_published": 0.0435,
+    "median_corrected": 0.25925,
+    "median_shift_eV": 0.21575,
+    "n_changed_by_more_than_1meV": 17,
+    "n_corrected_rows_in_screened_set": 17
+  },
+  "n_candidates_with_independent_gap": 13
+}

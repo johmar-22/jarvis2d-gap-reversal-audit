@@ -1,0 +1,79 @@
+{
+  "dataset_checks": {
+    "2d_with_mp_style_parent": 1038,
+    "3d_candidate_parent_rows": 1053,
+    "ambiguous_parent_ids": 150,
+    "ambiguous_ids_with_gap_spread": 150,
+    "ambiguous_ids_with_differing_settings": 42,
+    "ambiguous_ids_dropped_spread_gt_0p1": 4,
+    "tau_published_reproduced": 0.5317499999999982
+  },
+  "A_as_published": {
+    "n_groups": 42,
+    "frac_zero": 0.7142857142857143,
+    "p90": 0.08050000000000002,
+    "p95": 0.5317499999999982,
+    "max": 3.471,
+    "p95_boot95": [
+      0.02570000000000002,
+      3.424149999999996
+    ]
+  },
+  "B_same_formula_and_spg": {
+    "n_groups": 40,
+    "frac_zero": 0.75,
+    "p90": 0.029200000000000146,
+    "p95": 0.08524999999999999,
+    "max": 2.534,
+    "p95_boot95": [
+      0.0019999999999997797,
+      2.534
+    ]
+  },
+  "C_B_and_spread_le_0p1": {
+    "n_groups": 38,
+    "frac_zero": 0.7894736842105263,
+    "p90": 0.0013000000000000164,
+    "p95": 0.030300000000000073,
+    "max": 0.08400000000000007,
+    "p95_boot95": [
+      0.0010000000000000009,
+      0.08400000000000007
+    ]
+  },
+  "D_pairwise_of_B": {
+    "n_pairs": 48,
+    "p95": 0.07174999999999998,
+    "max": 2.534
+  },
+  "between_workflow_monolayer_agreement": {
+    "exact_one_to_one (source of record) | all": {
+      "n": 205,
+      "median_signed": 0.04700321209834368,
+      "median_abs": 0.12945383709207725,
+      "p90_abs": 0.5930848809035566,
+      "p95_abs": 1.00545273594473
+    },
+    "exact_one_to_one (source of record) | outside_published_tail": {
+      "n": 194,
+      "median_signed": 0.07124528567110563,
+      "median_abs": 0.12419573652692928,
+      "p90_abs": 0.42143524581398467,
+      "p95_abs": 0.6781285247302082
+    },
+    "exact_plus_lattice (sensitivity) | all": {
+      "n": 253,
+      "median_signed": 0.07761056032232894,
+      "median_abs": 0.14307048639116737,
+      "p90_abs": 0.6737667430511275,
+      "p95_abs": 1.0770927470678944
+    },
+    "exact_plus_lattice (sensitivity) | outside_published_tail": {
+      "n": 239,
+      "median_signed": 0.08304874191960754,
+      "median_abs": 0.1381178123045026,
+      "p90_abs": 0.5235540200400404,
+      "p95_abs": 0.7890462370396798
+    }
+  }
+}

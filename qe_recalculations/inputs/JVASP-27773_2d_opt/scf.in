@@ -1,0 +1,38 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'j01'
+  outdir = './tmp'
+  pseudo_dir = './pseudo'
+  verbosity = 'high'
+  disk_io = 'low'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 3
+  ntyp = 2
+  ecutwfc = 60.0000
+  ecutrho = 480.0000
+  input_dft = 'vdw-df-obk8'
+  nspin = 1
+  occupations = 'fixed'
+/
+&ELECTRONS
+  conv_thr = 1.0e-08
+  mixing_beta = 0.3
+  mixing_mode = 'plain'
+  electron_maxstep = 300
+  diagonalization = 'david'
+/
+ATOMIC_SPECIES
+  Zn 65.4090 Zn.pbe-dnl-kjpaw_psl.1.0.0.UPF
+  Cl 35.4530 Cl.pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+      3.6650595464     0.0000000000     0.0000000000
+      0.0000000000     3.6650595464     0.0000000000
+      0.0000000000     0.0000000000    23.9312000000
+ATOMIC_POSITIONS crystal
+  Zn   0.5000000619   0.5000000619   0.5000000000
+  Cl   0.0000000000   0.5000000619   0.4420216054
+  Cl   0.5000000619   0.0000000000   0.5579783946
+K_POINTS automatic
+  10 10 1 0 0 0

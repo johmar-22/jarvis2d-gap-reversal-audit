@@ -1,0 +1,98 @@
+{
+ "id": "JVASP-14417_2d_opt",
+ "jid": "JVASP-14417",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 60.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": true,
+ "status": "ok",
+ "reason": null,
+ "hash": "f44d0fd90c98a223",
+ "kmesh": "8x8x1",
+ "natoms": 4,
+ "vacuum_widths": [
+  2.176,
+  2.176,
+  24.789
+ ],
+ "cell": [
+  [
+   4.352319,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   4.352319,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   28.673183
+  ]
+ ],
+ "upf": {
+  "Ag": "Ag.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "I": "I.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "scf_attempt": "1: beta 0.3 plain david",
+ "nelec": 36.0,
+ "etot_ry": -1478.1408349210856,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 3,
+ "nscf_recheck": {
+  "nbnd": 34,
+  "warnings": 1,
+  "edge_shift": 5.417888360170764e-14,
+  "ladder_shift": 3.80876663541585e-10,
+  "gap_first": 1.9659577491681262,
+  "gap_more_bands": 1.9659577491680535
+ },
+ "nbnd": 34,
+ "gap": 1.9659577491680535,
+ "vbm": -3.429872596032873,
+ "cbm": -1.4639148468648193,
+ "direct": true,
+ "k_vbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  1.9659577491680535,
+  2.978943605508301,
+  4.042837114485023,
+  4.042874958987823,
+  5.44579018911441,
+  5.899032032477648
+ ],
+ "nk_irr": 21,
+ "homo_xml": -3.429872596032873,
+ "lumo_xml": -1.4639148468648193,
+ "slab_zmin": 12.394428615305461,
+ "slab_zmax": 16.27875438469453,
+ "slab_thickness": 3.8843257693890685,
+ "cell_perp": 28.673107332275617,
+ "vacuum_width": 24.788781562886548,
+ "evac": 2.483634337804671,
+ "evac_flatness": 0.00025756332944171234,
+ "vacuum_asymmetry": 0.001187817710427641,
+ "electron_affinity": 3.94754918466949,
+ "ionisation_potential": 5.913506933837544,
+ "cbm_outside_1A": 0.19690992405685626,
+ "cbm_outside_2A": 0.05597488071164414,
+ "cbm_outside_3A": 0.009548021912386795,
+ "vbm_outside_1A": 0.043474342116776254,
+ "vbm_outside_2A": 0.0015887394136138155,
+ "vbm_outside_3A": 3.663422219979395e-05,
+ "seconds": 564.3218507766724
+}

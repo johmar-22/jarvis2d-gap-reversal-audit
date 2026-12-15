@@ -1,0 +1,191 @@
+{
+ "Ag.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "1bf3b9d1ea5c878ed41c5a948ea6da200a6ff61a56263c459cc089c702bb02cb",
+  "bytes": 2006848,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Ag.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Al.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "450c947cbbf30c33a5a77685bbe9a270947816f8a93837c02c749d0ee4e3ab4a",
+  "bytes": 1678298,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Al.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "As.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "eab4eca53545664f218f205957e8e53ae825186a622411986e8063cf26e95628",
+  "bytes": 1113750,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/As.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "B.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "4a41b06dfc361efde113fc033a06b9103e6d09df58f6f167c44b47e5ed082135",
+  "bytes": 848121,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/B.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Bi.pbe-dn-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "cce26a0b77df168b4696c1d440d81c5dab9c142d0bb9c03b9b205b7244730b7c",
+  "bytes": 2200717,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Bi.pbe-dn-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Br.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "ff3d2c09db2de579d753badda994d855bbe02e3fdb2978cb0910de5e63155ab3",
+  "bytes": 1118102,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Br.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Cd.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "cef1ab490a9ded1c63fd267a79036fd3fe963b105a59025f63ec9d0eb7b45655",
+  "bytes": 2010989,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Cd.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Cd.rel-pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "d438cb45462a5b01694acfc1dfe3e49004734755da370d0baa7b1027e23dba29",
+  "bytes": 4767990,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Cd.rel-pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Cl.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "74008956dde5d235330a1561c180273fc78996eed51dca09039362f89a0988ab",
+  "bytes": 1711486,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Cl.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Ga.pbe-dn-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "7e1db62c3e74c3cf88d7994fe857d2b156ca4d0bc00e780603642213356edceb",
+  "bytes": 1869765,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Ga.pbe-dn-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "H.pbe-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "dd48be99c7a91c4163ed123cdac938af189a9f62f382c41e3f664d00a586839d",
+  "bytes": 337027,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/H.pbe-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Hf.pbe-spn-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "095c2e6c7997f8b78dedd2132f6cf12c60e93e1a30c77a85b2d552a0527b87bd",
+  "bytes": 2143956,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Hf.pbe-spn-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "I.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "64df2a93de01c77363f8e12f2985e3efbc1665d9f90a4c1462a1d1f3056df823",
+  "bytes": 2023917,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/I.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "I.rel-pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "c7ce679d2426cea1b7508a63104b6a8492529af66860ce7f5afba00f3cc49123",
+  "bytes": 4812332,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/I.rel-pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Mg.pbe-spnl-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "c6420b82107b1fe96a798a0232093dacb0e0917dbb49bccbff5f845525b2810a",
+  "bytes": 958554,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Mg.pbe-spnl-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "N.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "abe5bd581a36b8873ea610a60244f5609cc3c8f2044ae382b8bff0142616fd2c",
+  "bytes": 867018,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/N.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "O.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "6d4f573d1f5d8fab1d334ed76fefbac21fdbb2c406af7f85ab8c6aab0e84ccc0",
+  "bytes": 875299,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/O.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "P.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "7bad261e718f8ece9fcf82dc4ec6a2c7b06badd552f95ad6f1faaf2183b58dd1",
+  "bytes": 1697731,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/P.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Pb.pbe-dn-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "43aff3f88cd4e1f0c119677dba0d866622c3e720c93ef0286b41a8e0e1c6e2bf",
+  "bytes": 2195533,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Pb.pbe-dn-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Pb.rel-pbe-dn-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "cad65b5875a51b468e9d879e574421566f3441d2b1461f0e94fbe396d66e62ba",
+  "bytes": 5146001,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Pb.rel-pbe-dn-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Re.pbe-spn-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "302ba5468810d9d73572d3de672d1c7c92ca073a2ed8bb80daf2353f134f1ba6",
+  "bytes": 2154743,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Re.pbe-spn-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "S.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "eef73cde70eab05e898f3a68cdb263ca5f70b3a31604743d6cc2ad9bfd419736",
+  "bytes": 1705898,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/S.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Se.pbe-n-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "92c94ecdb4217de69da39e4c36e96c178e38da9c7b574ef83df317b16d9e403c",
+  "bytes": 1113298,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Se.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Sn.pbe-dn-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "eb7ea00897161918812d50217c791eac0abea1d8cdee8655f6d1a294bb9c8a77",
+  "bytes": 2017125,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Sn.pbe-dn-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Y.pbe-spn-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "a584451b8fcc2ca9775e323d7f4d378746b54713d497f219b1cf2e01bbbcd741",
+  "bytes": 1986368,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Y.pbe-spn-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Zn.pbe-dnl-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "10d08663f50382194594cb9fefacfd36ef3484e87f3f2c6b53801fc6e662f9fa",
+  "bytes": 1857337,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Zn.pbe-dnl-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ },
+ "Zr.pbe-spn-kjpaw_psl.1.0.0.UPF": {
+  "sha256": "8487eafae01ecc4d575ef21701051ee89c3032f76d1b464d99c962155eca30ac",
+  "bytes": 1988207,
+  "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Zr.pbe-spn-kjpaw_psl.1.0.0.UPF",
+  "library": "pslibrary 1.0.0 (A. Dal Corso, Comput. Mater. Sci. 95, 337 (2014))",
+  "downloaded": "2026-11-15"
+ }
+}

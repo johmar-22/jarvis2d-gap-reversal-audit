@@ -1,0 +1,51 @@
+{
+ "id": "JVASP-27955_2d_pbe_spin_m2",
+ "jid": "JVASP-27955",
+ "side": "2d",
+ "xc": "pbe",
+ "ecut": 60.0,
+ "vac_extra": 0.0,
+ "kind": "spin",
+ "pp": false,
+ "tot_mag": 2,
+ "status": "ok",
+ "reason": null,
+ "hash": "2d31c912f85a6897",
+ "kmesh": "12x12x1",
+ "natoms": 11,
+ "vacuum_widths": [
+  0.877,
+  0.877,
+  20.056
+ ],
+ "cell": [
+  [
+   3.03707,
+   -0.0,
+   0.0
+  ],
+  [
+   -1.518534,
+   2.630179,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   31.422963
+  ]
+ ],
+ "upf": {
+  "Mg": "Mg.pbe-spnl-kjpaw_psl.1.0.0.UPF",
+  "H": "H.pbe-kjpaw_psl.1.0.0.UPF",
+  "O": "O.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "engine": "e07",
+ "scf_attempt": "1: beta 0.3 plain david",
+ "nelec": 72.0,
+ "etot_ry": -776.7863853823281,
+ "mag_total": 1.999999999999982,
+ "mag_absolute": 2.000978429486093,
+ "seconds": 290.6639552116394
+}

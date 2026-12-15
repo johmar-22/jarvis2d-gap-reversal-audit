@@ -1,0 +1,13 @@
+labels,k,positives_in_top_k,precision_at_k,base_rate,lift
+published (33 positives),10,4,0.4,0.093484419263456,4.278787878787879
+published (33 positives),20,7,0.35,0.093484419263456,3.7439393939393937
+published (33 positives),50,10,0.2,0.093484419263456,2.13939393939394
+published (33 positives),100,15,0.15,0.093484419263456,1.6045454545454545
+final relabelling (23 not genuine -> 10 positives),10,2,0.2,0.0283286118980169,7.0600000000000005
+final relabelling (23 not genuine -> 10 positives),20,4,0.2,0.0283286118980169,7.0600000000000005
+final relabelling (23 not genuine -> 10 positives),50,5,0.1,0.0283286118980169,3.53
+final relabelling (23 not genuine -> 10 positives),100,5,0.05,0.0283286118980169,1.765
+survivors only (6 positives; sensitivity),10,2,0.2,0.0169971671388102,11.766666666666666
+survivors only (6 positives; sensitivity),20,4,0.2,0.0169971671388102,11.766666666666666
+survivors only (6 positives; sensitivity),50,5,0.1,0.0169971671388102,5.883333333333333
+survivors only (6 positives; sensitivity),100,5,0.05,0.0169971671388102,2.9416666666666664

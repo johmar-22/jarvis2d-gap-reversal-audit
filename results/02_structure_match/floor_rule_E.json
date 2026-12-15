@@ -1,0 +1,58 @@
+{
+  "matcher": {
+    "ltol": 0.2,
+    "stol": 0.3,
+    "angle_tol": 5.0,
+    "primitive_cell": true,
+    "scale": true
+  },
+  "groups_total": 42,
+  "repeat_groups": 40,
+  "non_repeat_groups": [
+    "mp-29509",
+    "mp-554340"
+  ],
+  "groups_dropped_by_spread_rule": [
+    {
+      "mp_id": "mp-27399",
+      "all_pairs_match": true,
+      "spread_eV": 0.10899999999999999
+    },
+    {
+      "mp_id": "mp-29509",
+      "all_pairs_match": false,
+      "spread_eV": 3.471
+    },
+    {
+      "mp_id": "mp-554340",
+      "all_pairs_match": false,
+      "spread_eV": 0.554
+    },
+    {
+      "mp_id": "mp-561591",
+      "all_pairs_match": true,
+      "spread_eV": 2.534
+    }
+  ],
+  "E_p90": 0.029200000000000146,
+  "E_p95": 0.08524999999999999,
+  "E_max": 2.534,
+  "E_frac_zero": 0.75,
+  "E_p95_boot95": [
+    0.0019999999999997797,
+    2.534
+  ],
+  "F_n_pairs": 48,
+  "F_p95": 0.07174999999999998,
+  "F_max": 2.534,
+  "partition_at_E_p95": {
+    "anomalous": 54,
+    "within": 57,
+    "conventional": 242
+  },
+  "partition_at_F_p95": {
+    "anomalous": 55,
+    "within": 53,
+    "conventional": 245
+  }
+}

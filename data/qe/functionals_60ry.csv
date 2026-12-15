@@ -1,0 +1,41 @@
+xc_qe,ecutwfc,kpts,status,vbm,cbm,gap,nelec,nbnd,xc_reported,etot_ry,seconds,log,label,system,functional,scan,jid,role
+pbe,60,12x12x1,ok,-6.2912,-0.2337,6.0575,24.0,20.0,PBE,-300.47125654,524.9,/content/qe_work2/MgCl2_cut60_nscf/nscf.out,MgCl2,2D,PBE,cutcheck,,
+pbe,80,12x12x1,ok,-6.2913,-0.2326,6.0587,24.0,20.0,PBE,-300.4745826,783.4,/content/qe_work2/MgCl2_cut80_nscf/nscf.out,MgCl2,2D,PBE,cutcheck,,
+pbe,60,12x12x1,ok,-3.5399,-1.0993,2.4406,26.0,21.0,PBE,-1139.77164616,496.2,/content/qe_work2/CdI2_cut60_nscf/nscf.out,CdI2,2D,PBE,cutcheck,,
+pbe,80,12x12x1,ok,-3.5402,-1.0996,2.4406,26.0,21.0,PBE,-1139.77224734,844.7,/content/qe_work2/CdI2_cut80_nscf/nscf.out,CdI2,2D,PBE,cutcheck,,
+pbe,60,12x12x1,ok,-4.9093,0.916,5.8253,32.0,24.0,PBE,-321.74542746,2386.5,/content/qe_work2/AlClO_cut60_nscf/nscf.out,AlClO,2D,PBE,cutcheck,,
+pbe,80,12x12x1,ok,-4.9093,0.9166,5.8259,32.0,24.0,PBE,-321.74745452,3728.0,/content/qe_work2/AlClO_cut80_nscf/nscf.out,AlClO,2D,PBE,cutcheck,,
+pbe,60,12x12x1,ok,-3.039,0.211,3.25,24.0,20.0,PBE,-227.40102778,249.7,/content/qe_work2/MgH2O2_cut60_nscf/nscf.out,MgH2O2,2D,PBE,cutcheck,,
+pbe,80,12x12x1,ok,-3.0384,0.2405,3.2789,24.0,20.0,PBE,-227.40615945,460.5,/content/qe_work2/MgH2O2_cut80_nscf/nscf.out,MgH2O2,2D,PBE,cutcheck,,
+pbe,60,12x12x1,ok,-6.2912,-0.2337,6.0575,24.0,20.0,PBE,-300.47125654,531.3,/content/qe_work2/MgCl2_2D_PBE_nscf/nscf.out,MgCl2,2D,PBE,production,JVASP-20007,"control, already measured"
+pbe,60,12x12x12,ok,2.1283,7.5805,5.4521999999999995,24.0,20.0,PBE,-300.46900123,2914.0,/content/qe_work2/MgCl2_3D_PBE_nscf/nscf.out,MgCl2,3D,PBE,production,JVASP-170,"control, already measured"
+vdw-df,60,12x12x1,ok,-6.4853,-0.3692,6.116099999999999,24.0,20.0,VDW-DF,-304.0715909,700.9,/content/qe_work2/MgCl2_2D_vdWDF_nscf/nscf.out,MgCl2,2D,vdW-DF,production,JVASP-20007,"control, already measured"
+vdw-df,60,12x12x12,ok,2.0509,7.748,5.697100000000001,24.0,20.0,VDW-DF,-304.08258819,3154.1,/content/qe_work2/MgCl2_3D_vdWDF_nscf/nscf.out,MgCl2,3D,vdW-DF,production,JVASP-170,"control, already measured"
+vdw-df2,60,12x12x1,ok,-6.6152,-0.6832,5.9319999999999995,24.0,20.0,VDW-DF2,-306.5926915,706.3,/content/qe_work2/MgCl2_2D_vdWDF2_nscf/nscf.out,MgCl2,2D,vdW-DF2,production,JVASP-20007,"control, already measured"
+vdw-df2,60,12x12x12,ok,1.9616,7.3551,5.3935,24.0,20.0,VDW-DF2,-306.60312851,3262.4,/content/qe_work2/MgCl2_3D_vdWDF2_nscf/nscf.out,MgCl2,3D,vdW-DF2,production,JVASP-170,"control, already measured"
+vdw-df-obk8,60,12x12x1,ok,-6.5,-0.4603,6.0397,24.0,20.0,VDW-DF-OBK8,-302.19535591,711.2,/content/qe_work2/MgCl2_2D_optB88vdW_nscf/nscf.out,MgCl2,2D,optB88-vdW,production,JVASP-20007,"control, already measured"
+vdw-df-obk8,60,12x12x12,ok,1.9594,7.4029,5.4435,24.0,20.0,VDW-DF-OBK8,-302.20902036,3105.4,/content/qe_work2/MgCl2_3D_optB88vdW_nscf/nscf.out,MgCl2,3D,optB88-vdW,production,JVASP-170,"control, already measured"
+pbe,60,12x12x1,ok,-3.5399,-1.0993,2.4406,26.0,21.0,PBE,-1139.77164616,507.4,/content/qe_work2/CdI2_2D_PBE_nscf/nscf.out,CdI2,2D,PBE,production,JVASP-6769,"TM halide, tightest channel margin"
+pbe,60,12x12x12,ok,3.8231,6.0088,2.1856999999999998,52.0,34.0,PBE,-2279.5394942,2438.9,/content/qe_work2/CdI2_3D_PBE_nscf/nscf.out,CdI2,3D,PBE,production,JVASP-5485,"TM halide, tightest channel margin"
+vdw-df,60,12x12x1,ok,-3.6903,-1.2488,2.4415000000000004,26.0,21.0,VDW-DF,-1153.50805746,852.3,/content/qe_work2/CdI2_2D_vdWDF_nscf/nscf.out,CdI2,2D,vdW-DF,production,JVASP-6769,"TM halide, tightest channel margin"
+vdw-df,60,12x12x12,ok,3.7969,6.0036,2.2066999999999997,52.0,34.0,VDW-DF,-2307.0418032,2817.0,/content/qe_work2/CdI2_3D_vdWDF_nscf/nscf.out,CdI2,3D,vdW-DF,production,JVASP-5485,"TM halide, tightest channel margin"
+vdw-df2,60,12x12x1,ok,-3.7347,-1.4803,2.2544000000000004,26.0,21.0,VDW-DF2,-1163.34101002,719.6,/content/qe_work2/CdI2_2D_vdWDF2_nscf/nscf.out,CdI2,2D,vdW-DF2,production,JVASP-6769,"TM halide, tightest channel margin"
+vdw-df2,60,12x12x12,ok,3.8376,5.8462,2.0085999999999995,52.0,34.0,VDW-DF2,-2326.70887233,3997.5,/content/qe_work2/CdI2_3D_vdWDF2_nscf/nscf.out,CdI2,3D,vdW-DF2,production,JVASP-5485,"TM halide, tightest channel margin"
+vdw-df-obk8,60,12x12x1,ok,-3.7419,-1.3853,2.3566,26.0,21.0,VDW-DF-OBK8,-1147.21668674,732.6,/content/qe_work2/CdI2_2D_optB88vdW_nscf/nscf.out,CdI2,2D,optB88-vdW,production,JVASP-6769,"TM halide, tightest channel margin"
+vdw-df-obk8,60,12x12x12,ok,3.6591,5.756,2.0969,52.0,34.0,VDW-DF-OBK8,-2294.47070586,2970.3,/content/qe_work2/CdI2_3D_optB88vdW_nscf/nscf.out,CdI2,3D,optB88-vdW,production,JVASP-5485,"TM halide, tightest channel margin"
+pbe,60,12x12x1,ok,-4.9093,0.916,5.8253,32.0,24.0,PBE,-321.74542746,2326.1,/content/qe_work2/AlClO_2D_PBE_nscf/nscf.out,AlClO,2D,PBE,production,JVASP-6271,"non-TM oxyhalide, tightest verdict margin"
+pbe,60,12x12x12,ok,3.6917,9.3389,5.647200000000001,32.0,24.0,PBE,-321.74226746,2001.6,/content/qe_work2/AlClO_3D_PBE_nscf/nscf.out,AlClO,3D,PBE,production,JVASP-13787,"non-TM oxyhalide, tightest verdict margin"
+vdw-df,60,12x12x1,ok,-5.091,0.7683,5.8593,32.0,24.0,VDW-DF,-327.89229036,2656.7,/content/qe_work2/AlClO_2D_vdWDF_nscf/nscf.out,AlClO,2D,vdW-DF,production,JVASP-6271,"non-TM oxyhalide, tightest verdict margin"
+vdw-df,60,12x12x12,ok,3.6424,9.5145,5.8721,32.0,24.0,VDW-DF,-327.90471653,2008.1,/content/qe_work2/AlClO_3D_vdWDF_nscf/nscf.out,AlClO,3D,vdW-DF,production,JVASP-13787,"non-TM oxyhalide, tightest verdict margin"
+vdw-df2,60,12x12x1,ok,-5.1968,0.5502,5.747,32.0,24.0,VDW-DF2,-331.78719272,2326.2,/content/qe_work2/AlClO_2D_vdWDF2_nscf/nscf.out,AlClO,2D,vdW-DF2,production,JVASP-6271,"non-TM oxyhalide, tightest verdict margin"
+vdw-df2,60,12x12x12,ok,3.6028,9.2551,5.6523,32.0,24.0,VDW-DF2,-331.79961009,2421.8,/content/qe_work2/AlClO_3D_vdWDF2_nscf/nscf.out,AlClO,3D,vdW-DF2,production,JVASP-13787,"non-TM oxyhalide, tightest verdict margin"
+vdw-df-obk8,60,12x12x1,ok,-5.1119,0.7107,5.8226,32.0,24.0,VDW-DF-OBK8,-324.90006202,2606.0,/content/qe_work2/AlClO_2D_optB88vdW_nscf/nscf.out,AlClO,2D,optB88-vdW,production,JVASP-6271,"non-TM oxyhalide, tightest verdict margin"
+vdw-df-obk8,60,12x12x12,ok,3.5445,9.2073,5.6628,32.0,24.0,VDW-DF-OBK8,-324.91630076,2503.6,/content/qe_work2/AlClO_3D_optB88vdW_nscf/nscf.out,AlClO,3D,optB88-vdW,production,JVASP-13787,"non-TM oxyhalide, tightest verdict margin"
+pbe,60,12x12x1,ok,-3.039,0.211,3.25,24.0,20.0,PBE,-227.40102778,236.3,/content/qe_work2/MgH2O2_2D_PBE_nscf/nscf.out,MgH2O2,2D,PBE,production,JVASP-27958,"non-TM hydroxide survivor, puts H in the test"
+pbe,60,12x12x12,no HO/LU line in nscf output,,,,24.0,,,,,/content/qe_work2/MgH2O2_3D_PBE_nscf/nscf.out,MgH2O2,3D,PBE,production,JVASP-4119,"non-TM hydroxide survivor, puts H in the test"
+vdw-df,60,12x12x1,ok,-3.2852,-0.3336,2.9516,24.0,20.0,VDW-DF,-229.44373623,525.8,/content/qe_work2/MgH2O2_2D_vdWDF_nscf/nscf.out,MgH2O2,2D,vdW-DF,production,JVASP-27958,"non-TM hydroxide survivor, puts H in the test"
+vdw-df,60,12x12x12,ok,3.0511,7.7346,4.6835,24.0,20.0,VDW-DF,-229.4555676,575.3,/content/qe_work2/MgH2O2_3D_vdWDF_nscf/nscf.out,MgH2O2,3D,vdW-DF,production,JVASP-4119,"non-TM hydroxide survivor, puts H in the test"
+vdw-df2,60,12x12x1,ok,-3.4975,-0.5362,2.9613,24.0,20.0,VDW-DF2,-230.75639112,625.2,/content/qe_work2/MgH2O2_2D_vdWDF2_nscf/nscf.out,MgH2O2,2D,vdW-DF2,production,JVASP-27958,"non-TM hydroxide survivor, puts H in the test"
+vdw-df2,60,12x12x12,ok,2.8919,7.3793,4.487399999999999,24.0,20.0,VDW-DF2,-230.77004014,522.6,/content/qe_work2/MgH2O2_3D_vdWDF2_nscf/nscf.out,MgH2O2,3D,vdW-DF2,production,JVASP-4119,"non-TM hydroxide survivor, puts H in the test"
+vdw-df-obk8,60,12x12x1,ok,-3.3088,-0.3311,2.9777,24.0,20.0,VDW-DF-OBK8,-228.35004556,431.4,/content/qe_work2/MgH2O2_2D_optB88vdW_nscf/nscf.out,MgH2O2,2D,optB88-vdW,production,JVASP-27958,"non-TM hydroxide survivor, puts H in the test"
+vdw-df-obk8,60,12x12x12,ok,2.8922,7.3489,4.4567000000000005,24.0,20.0,VDW-DF-OBK8,-228.37155881,586.4,/content/qe_work2/MgH2O2_3D_optB88vdW_nscf/nscf.out,MgH2O2,3D,optB88-vdW,production,JVASP-4119,"non-TM hydroxide survivor, puts H in the test"

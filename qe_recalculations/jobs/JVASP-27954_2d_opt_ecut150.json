@@ -1,0 +1,109 @@
+{
+ "id": "JVASP-27954_2d_opt_ecut150",
+ "jid": "JVASP-27954",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 150.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": true,
+ "status": "ok",
+ "reason": null,
+ "hash": "05fcfadf6d5b9b36",
+ "kmesh": "12x12x1",
+ "natoms": 13,
+ "vacuum_widths": [
+  0.874,
+  0.874,
+  20.067
+ ],
+ "cell": [
+  [
+   3.028313,
+   0.0,
+   0.0
+  ],
+  [
+   -1.514157,
+   2.622596,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   33.887648
+  ]
+ ],
+ "upf": {
+  "Mg": "Mg.pbe-spnl-kjpaw_psl.1.0.0.UPF",
+  "H": "H.pbe-kjpaw_psl.1.0.0.UPF",
+  "O": "O.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "engine": "e08",
+ "nosym_retry": "sym_rho_init_shell",
+ "scf_attempt": "1: beta 0.3 plain david",
+ "scf_outcomes": [
+  "scf0: stopped: sym_rho_init_shell (error 4): lone vector (0 min)",
+  "scf0_nosym: converged (83 min)"
+ ],
+ "nelec": 88.0,
+ "etot_ry": -964.1991856828354,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 33,
+ "nscf_outcomes": [
+  "david: ok"
+ ],
+ "nscf_recheck": {
+  "nbnd": 73,
+  "diagonaliser": "david",
+  "warnings": 11,
+  "edge_shift": 2.233768725545815e-13,
+  "ladder_shift": 1.2683187833317788e-12,
+  "gap_first": 2.5383701342014247,
+  "gap_more_bands": 2.538370134201798
+ },
+ "nbnd": 73,
+ "gap": 2.538370134201798,
+ "vbm": 0.39648362116012353,
+ "cbm": 2.934853755361922,
+ "direct": true,
+ "k_vbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  2.538370134201798,
+  2.5552788619955518,
+  3.8423977970854515,
+  4.253895852009024,
+  4.785008452295649,
+  5.246058143102678
+ ],
+ "nk_irr": 74,
+ "homo_xml": 0.39648362116012353,
+ "lumo_xml": 2.934853755361922,
+ "slab_zmin": 10.033371077785652,
+ "slab_zmax": 23.854276922214332,
+ "slab_thickness": 13.82090584442868,
+ "cell_perp": 33.88757723433693,
+ "vacuum_width": 20.06667138990825,
+ "evac": 4.279281068937041,
+ "evac_flatness": 8.553383743059584e-05,
+ "vacuum_asymmetry": 0.0002750733411698292,
+ "electron_affinity": 1.3444273135751192,
+ "ionisation_potential": 3.8827974477769174,
+ "cbm_outside_1A": 0.5732055625152077,
+ "cbm_outside_2A": 0.2600994976505441,
+ "cbm_outside_3A": 0.09368570584919678,
+ "vbm_outside_1A": 1.640099099642356e-06,
+ "vbm_outside_2A": 1.2123164916388873e-08,
+ "vbm_outside_3A": 1.054506482134343e-10,
+ "seconds": 10798.740611314774
+}

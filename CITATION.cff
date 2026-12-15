@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the article and this repository."
+title: "Dimensional band-gap reversals in JARVIS-DFT: spin-channel audit and independent recalculation"
+type: software
+version: "1.0.0"
+date-released: "2026-12-15"
+authors:
+  - family-names: Omar
+    given-names: "Johaimen M."
+    affiliation: "Institute of Graduate Studies, Kastamonu University; Mindanao State University-Main Campus"
+repository-code: "https://github.com/johmar-22/jarvis2d-gap-reversal-audit"
+license: MIT
+keywords:
+  - density functional theory
+  - two-dimensional materials
+  - quantum confinement
+  - band gap
+  - JARVIS-DFT
+  - Quantum ESPRESSO

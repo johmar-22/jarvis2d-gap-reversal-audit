@@ -1,0 +1,100 @@
+{
+ "id": "JVASP-28262_2d_opt",
+ "jid": "JVASP-28262",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 60.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": true,
+ "status": "ok",
+ "reason": null,
+ "hash": "7ab078f21e966202",
+ "kmesh": "10x8x1",
+ "natoms": 8,
+ "vacuum_widths": [
+  1.52,
+  1.084,
+  19.678
+ ],
+ "cell": [
+  [
+   3.040352,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   3.82328,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   25.152066
+  ]
+ ],
+ "upf": {
+  "Ga": "Ga.pbe-dn-kjpaw_psl.1.0.0.UPF",
+  "H": "H.pbe-kjpaw_psl.1.0.0.UPF",
+  "O": "O.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "engine": "e08",
+ "scf_attempt": "1: beta 0.3 plain david",
+ "scf_outcomes": [
+  "scf0: converged (4 min)"
+ ],
+ "nelec": 52.0,
+ "etot_ry": -728.4740997510588,
+ "nscf_diagonaliser": "paro",
+ "nscf_unconverged_warnings": 0,
+ "nscf_outcomes": [
+  "david: c_bands (error 1): too many bands are not converged",
+  "cg: c_bands (error 1): too many bands are not converged",
+  "paro: ok"
+ ],
+ "nbnd": 34,
+ "gap": 3.062265304219702,
+ "vbm": -3.1766429710236315,
+ "cbm": -0.11437766680392973,
+ "direct": true,
+ "k_vbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  3.062265304219702,
+  4.392546896886737,
+  5.283243388512525,
+  5.72820436635162,
+  5.7566618115780015,
+  6.076683155383413
+ ],
+ "nk_irr": 30,
+ "homo_xml": -3.1766429710236315,
+ "lumo_xml": -0.11437766680392973,
+ "slab_zmin": 9.839082712342597,
+ "slab_zmax": 15.312983287657412,
+ "slab_thickness": 5.473900575314815,
+ "cell_perp": 25.152025672192394,
+ "vacuum_width": 19.67812509687758,
+ "evac": 2.9494473138107633,
+ "evac_flatness": 5.7057825709971866e-05,
+ "vacuum_asymmetry": 1.3322676295501878e-15,
+ "electron_affinity": 3.063824980614693,
+ "ionisation_potential": 6.126090284834395,
+ "cbm_outside_1A": 0.11452600896839504,
+ "cbm_outside_2A": 0.0310957143866879,
+ "cbm_outside_3A": 0.006739404072665711,
+ "vbm_outside_1A": 9.311148795321245e-07,
+ "vbm_outside_2A": 8.54963635443795e-08,
+ "vbm_outside_3A": 5.760503274387929e-08,
+ "seconds": 556.2397403717041
+}

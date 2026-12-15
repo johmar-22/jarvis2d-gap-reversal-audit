@@ -1,0 +1,112 @@
+{
+  "tau": 0.5317499999999982,
+  "alt_agree": 0.1,
+  "n_loptics_pairs": 221,
+  "sweep": [
+    {
+      "tau_eV": 0.085,
+      "n_pairs": 221,
+      "stored_anomalous": 37,
+      "loptics_anomalous": 34,
+      "both": 22
+    },
+    {
+      "tau_eV": 0.1,
+      "n_pairs": 221,
+      "stored_anomalous": 33,
+      "loptics_anomalous": 31,
+      "both": 20
+    },
+    {
+      "tau_eV": 0.2,
+      "n_pairs": 221,
+      "stored_anomalous": 31,
+      "loptics_anomalous": 23,
+      "both": 18
+    },
+    {
+      "tau_eV": 0.3,
+      "n_pairs": 221,
+      "stored_anomalous": 29,
+      "loptics_anomalous": 22,
+      "both": 16
+    },
+    {
+      "tau_eV": 0.4,
+      "n_pairs": 221,
+      "stored_anomalous": 26,
+      "loptics_anomalous": 20,
+      "both": 14
+    },
+    {
+      "tau_eV": 0.48,
+      "n_pairs": 221,
+      "stored_anomalous": 24,
+      "loptics_anomalous": 18,
+      "both": 12
+    },
+    {
+      "tau_eV": 0.5317,
+      "n_pairs": 221,
+      "stored_anomalous": 24,
+      "loptics_anomalous": 17,
+      "both": 12
+    },
+    {
+      "tau_eV": 0.6,
+      "n_pairs": 221,
+      "stored_anomalous": 22,
+      "loptics_anomalous": 17,
+      "both": 10
+    },
+    {
+      "tau_eV": 0.678,
+      "n_pairs": 221,
+      "stored_anomalous": 18,
+      "loptics_anomalous": 15,
+      "both": 9
+    },
+    {
+      "tau_eV": 0.7,
+      "n_pairs": 221,
+      "stored_anomalous": 18,
+      "loptics_anomalous": 13,
+      "both": 8
+    },
+    {
+      "tau_eV": 0.8,
+      "n_pairs": 221,
+      "stored_anomalous": 16,
+      "loptics_anomalous": 12,
+      "both": 8
+    }
+  ],
+  "defective_sides": {
+    "loptics_side": {
+      "higher channel": 15,
+      "below both": 9,
+      "above both": 3,
+      "between": 3,
+      "no value": 3,
+      "lower channel": 2
+    },
+    "bandst_side": {
+      "no value": 26,
+      "higher channel": 4,
+      "below both": 3,
+      "above both": 1,
+      "between": 1
+    }
+  },
+  "tail_vs_rest_loptics_disagreement": {
+    "tail": [
+      21,
+      26
+    ],
+    "rest": [
+      42,
+      229
+    ],
+    "p": 2.435462742763857e-10
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "id": "JVASP-75287_2d_opt_ecut100",
+ "jid": "JVASP-75287",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 100.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": true,
+ "status": "ok",
+ "reason": null,
+ "hash": "b7d471144e6ddbb6",
+ "kmesh": "6x6x1",
+ "natoms": 11,
+ "vacuum_widths": [
+  1.452,
+  1.454,
+  19.972
+ ],
+ "cell": [
+  [
+   8.283014,
+   -0.000524,
+   -0.001316
+  ],
+  [
+   4.141995,
+   7.17284,
+   0.000383
+  ],
+  [
+   -0.003729,
+   0.003409,
+   23.609251
+  ]
+ ],
+ "upf": {
+  "Y": "Y.pbe-spn-kjpaw_psl.1.0.0.UPF",
+  "I": "I.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "O": "O.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "engine": "e08",
+ "scf_attempt": "1: beta 0.3 plain david",
+ "scf_outcomes": [
+  "scf0: converged (34 min)"
+ ],
+ "nelec": 88.0,
+ "etot_ry": -3567.01308195189,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 0,
+ "nscf_outcomes": [
+  "david: ok"
+ ],
+ "nbnd": 58,
+ "gap": 2.5863268360053313,
+ "vbm": -3.374563083967515,
+ "cbm": -0.7882362479621835,
+ "direct": true,
+ "k_vbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  2.5863268360053313,
+  2.586360924452985,
+  3.136864811188175,
+  3.3084704477541265,
+  3.378177841554512,
+  3.6454032084515404
+ ],
+ "nk_irr": 20,
+ "homo_xml": -3.374563083967515,
+ "lumo_xml": -0.7882362479621835,
+ "slab_zmin": 9.985958941516216,
+ "slab_zmax": 13.623290424717988,
+ "slab_thickness": 3.6373314832017716,
+ "cell_perp": 23.609348152650526,
+ "vacuum_width": 19.972016669448756,
+ "evac": 2.947255065528774,
+ "evac_flatness": 0.024179834939948464,
+ "vacuum_asymmetry": 0.07885348555689164,
+ "electron_affinity": 3.7354913134909578,
+ "ionisation_potential": 6.3218181494962895,
+ "cbm_outside_1A": 0.03703874687834441,
+ "cbm_outside_2A": 0.003707096523307696,
+ "cbm_outside_3A": 0.00033250943856044657,
+ "vbm_outside_1A": 0.043879438749819255,
+ "vbm_outside_2A": 0.0010879805644932183,
+ "vbm_outside_3A": 3.333158261864533e-05,
+ "seconds": 3428.20144367218
+}

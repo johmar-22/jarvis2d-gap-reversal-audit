@@ -1,0 +1,99 @@
+{
+ "id": "JVASP-6271_2d_opt",
+ "jid": "JVASP-6271",
+ "side": "2d",
+ "xc": "vdw-df-obk8",
+ "ecut": 60.0,
+ "vac_extra": 0.0,
+ "kind": "gap",
+ "pp": true,
+ "status": "ok",
+ "reason": null,
+ "hash": "9b203c90a130c9db",
+ "kmesh": "10x10x1",
+ "natoms": 6,
+ "vacuum_widths": [
+  1.584,
+  1.819,
+  25.46
+ ],
+ "cell": [
+  [
+   3.168717,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   3.638961,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   30.495486
+  ]
+ ],
+ "upf": {
+  "Al": "Al.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "Cl": "Cl.pbe-n-kjpaw_psl.1.0.0.UPF",
+  "O": "O.pbe-n-kjpaw_psl.1.0.0.UPF"
+ },
+ "cached": false,
+ "scf_attempt": "1: beta 0.3 plain david",
+ "nelec": 32.0,
+ "etot_ry": -324.900062319336,
+ "nscf_diagonaliser": "david",
+ "nscf_unconverged_warnings": 13,
+ "nscf_recheck": {
+  "nbnd": 32,
+  "warnings": 10,
+  "edge_shift": 1.9162449405030202e-13,
+  "ladder_shift": 3.241851231905457e-13,
+  "gap_first": 5.82258112514713,
+  "gap_more_bands": 5.822581125146922
+ },
+ "nbnd": 32,
+ "gap": 5.822581125146922,
+ "vbm": -5.112097164833833,
+ "cbm": 0.7104839603130889,
+ "direct": false,
+ "k_vbm": [
+  -0.5,
+  0.0,
+  0.0
+ ],
+ "k_cbm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "ladder": [
+  5.822581125146922,
+  6.764618394887852,
+  7.286983171805868,
+  7.479759769893803,
+  7.843363816977521,
+  7.8976380392996814
+ ],
+ "nk_irr": 52,
+ "homo_xml": -5.112097164833833,
+ "lumo_xml": 0.7104839603130889,
+ "slab_zmin": 12.730154799961856,
+ "slab_zmax": 17.765331200038155,
+ "slab_thickness": 5.035176400076299,
+ "cell_perp": 30.49556189599292,
+ "vacuum_width": 25.460385495916622,
+ "evac": 2.9821970762168855,
+ "evac_flatness": 5.5745548212637885e-05,
+ "vacuum_asymmetry": 2.9526246336786244e-08,
+ "electron_affinity": 2.2717131159037964,
+ "ionisation_potential": 8.094294241050719,
+ "cbm_outside_1A": 0.216641530342787,
+ "cbm_outside_2A": 0.0955528060445372,
+ "cbm_outside_3A": 0.03076563634611562,
+ "vbm_outside_1A": 0.012010355554614938,
+ "vbm_outside_2A": 0.00013868905499569983,
+ "vbm_outside_3A": 1.3257045381465105e-06,
+ "seconds": 1115.6651163101196
+}

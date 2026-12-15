@@ -1,0 +1,176 @@
+{
+  "tau": 0.5317499999999982,
+  "engine": "e08",
+  "rules": {
+    "ECUT": 60.0,
+    "DUAL": 8,
+    "KLEN": 30.0,
+    "VAC_EXTRA": 10.0,
+    "ECUT_CHECK": 80.0,
+    "ECUT_LADDER": [
+      80.0,
+      100.0,
+      120.0,
+      150.0,
+      180.0
+    ],
+    "VAC_LADDER": [
+      10.0,
+      20.0
+    ],
+    "PP_FROM": 100.0,
+    "CUT_MARGIN": 1.0,
+    "DIAG_DUAL": 16,
+    "DIAG_LOW_DUAL": 4,
+    "CONV_POINTS_2D": 3,
+    "CONV_POINTS_3D": 2,
+    "NSCF_DIAGS": [
+      "david",
+      "cg",
+      "paro"
+    ],
+    "SYM_ABORT_ROUTINES": [
+      "angle_rot",
+      "sym_rho_init_shell",
+      "checkallsym"
+    ],
+    "GRID_SWING": 0.7141989524316079,
+    "SHIFT_TOL": 0.05,
+    "NFE_MARGIN": 2.0,
+    "NFE_FRAC": 0.5,
+    "SIDE_TOL": 0.15,
+    "MAG_TOL": 0.05,
+    "REF_TOL": 0.02,
+    "QE_VERSION": "7.6"
+  },
+  "pairs_done": 28,
+  "pairs_selected": 28,
+  "anomalous_under_qe": [
+    "AlHO2",
+    "Mg5H2O6",
+    "Mg2H2O3",
+    "Mg4H2O5",
+    "Mg3H2O4",
+    "MgH2O2"
+  ],
+  "tier_A": [
+    {
+      "formula": "AlHO2",
+      "delta_stored": -3.669,
+      "delta_qe": -2.204,
+      "delta_best": -2.096,
+      "delta_u": 0.037
+    },
+    {
+      "formula": "YCl3",
+      "delta_stored": -3.022,
+      "delta_qe": 0.529,
+      "delta_best": 0.529,
+      "delta_u": 0.0
+    },
+    {
+      "formula": "MgRe2O8",
+      "delta_stored": -2.803,
+      "delta_qe": 0.213,
+      "delta_best": 0.213,
+      "delta_u": 0.0
+    },
+    {
+      "formula": "Mg5H2O6",
+      "delta_stored": -2.721,
+      "delta_qe": -2.303,
+      "delta_best": -1.607,
+      "delta_u": 0.071
+    },
+    {
+      "formula": "Mg2H2O3",
+      "delta_stored": -2.548,
+      "delta_qe": -1.729,
+      "delta_best": -1.286,
+      "delta_u": 0.046
+    },
+    {
+      "formula": "Mg4H2O5",
+      "delta_stored": -2.524,
+      "delta_qe": -2.407,
+      "delta_best": -1.808,
+      "delta_u": 0.069
+    },
+    {
+      "formula": "Mg3H2O4",
+      "delta_stored": -1.965,
+      "delta_qe": -2.077,
+      "delta_best": -1.536,
+      "delta_u": 0.059
+    },
+    {
+      "formula": "MgH2O2",
+      "delta_stored": -1.418,
+      "delta_qe": -1.48,
+      "delta_best": -1.203,
+      "delta_u": 0.03
+    },
+    {
+      "formula": "BN",
+      "delta_stored": -1.069,
+      "delta_qe": 0.626,
+      "delta_best": 0.626,
+      "delta_u": 0.0
+    },
+    {
+      "formula": "As2S3",
+      "delta_stored": -0.78,
+      "delta_qe": -0.208,
+      "delta_best": -0.209,
+      "delta_u": 0.0
+    },
+    {
+      "formula": "PbI2",
+      "delta_stored": -0.674,
+      "delta_qe": 0.387,
+      "delta_best": 0.387,
+      "delta_u": 0.0
+    },
+    {
+      "formula": "AlH3O3",
+      "delta_stored": -0.592,
+      "delta_qe": -0.446,
+      "delta_best": -0.425,
+      "delta_u": 0.023
+    }
+  ],
+  "classification": {
+    "AlHO2 JVASP-14432": "survives the audit (semilocal DFT; not a confirmed physical effect) [M = 2 test of the monolayer did not converge]",
+    "YCl3 JVASP-20014": "not reproduced by an independent code",
+    "MgRe2O8 JVASP-60555": "not reproduced by an independent code",
+    "Mg5H2O6 JVASP-27954": "survives the audit (semilocal DFT; not a confirmed physical effect) [not converged in monolayer cutoff; empirical uncertainty U = 0.07 eV < margin 1.08 eV]",
+    "Mg2H2O3 JVASP-27957": "survives the audit (semilocal DFT; not a confirmed physical effect)",
+    "Mg4H2O5 JVASP-27955": "survives the audit (semilocal DFT; not a confirmed physical effect) [not converged in monolayer cutoff; empirical uncertainty U = 0.07 eV < margin 1.28 eV]",
+    "Mg3H2O4 JVASP-27956": "survives the audit (semilocal DFT; not a confirmed physical effect) [not converged in monolayer cutoff; empirical uncertainty U = 0.06 eV < margin 1.00 eV]",
+    "GaHO2 JVASP-28262": "not reproduced by an independent code",
+    "Bi2SeO5 JVASP-75138": "not reproduced by an independent code",
+    "ZnCl2 JVASP-27773": "not reproduced by an independent code",
+    "MgH2O2 JVASP-27958": "survives the audit (semilocal DFT; not a confirmed physical effect)",
+    "MgCl2 JVASP-20007": "not reproduced by an independent code",
+    "ZrP2H2O6 JVASP-27899": "not reproduced by an independent code",
+    "MgBr2 JVASP-6040": "not reproduced by an independent code",
+    "AlClO JVASP-6271": "not reproduced by an independent code",
+    "BN JVASP-77700": "not reproduced by an independent code",
+    "HfNCl JVASP-27758": "not reproduced by an independent code",
+    "YIO JVASP-76608": "not reproduced by an independent code",
+    "As2S3 JVASP-76567": "not reproduced by an independent code",
+    "CdBr2 JVASP-76511": "not reproduced by an independent code",
+    "PbI2 JVASP-19999": "not reproduced by an independent code",
+    "PbBrCl JVASP-75380": "undetermined (converged Delta_QE within 0.05 eV of -tau)",
+    "Y3I7O JVASP-75287": "not reproduced by an independent code",
+    "AlH3O3 JVASP-60505": "not reproduced by an independent code",
+    "CdI2 JVASP-6769": "not reproduced by an independent code",
+    "CdCl2 JVASP-19998": "not anomalous in either code",
+    "AgI JVASP-14417": "not anomalous in either code",
+    "SnS JVASP-19989": "not anomalous in either code"
+  },
+  "jobs": {
+    "ok": 239,
+    "failed": 1
+  }
+}
